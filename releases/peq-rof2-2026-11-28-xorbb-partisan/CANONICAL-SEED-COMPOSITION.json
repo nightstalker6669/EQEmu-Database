@@ -1,0 +1,25 @@
+{
+  "base": {
+    "archive_sha256": "d96d428e12dc5ae1644b2f572f594d6dafc9c194b90f1b57f72870569fa5ce62",
+    "commit": "3bd28cd695d6f26eb87005df12312f25e124ebdb",
+    "full_sql_sha256": "ceb002684d7a1d7028ea334fa713c804b7723f1c85582398e1efe90ae23821a9",
+    "release_tag": "peq-rof2-2026-11-28-offline-bazaar-stall-persistence-r2"
+  },
+  "existing_volume_upgrade_supported": false,
+  "fresh_install_only": true,
+  "full_sql_sha256": "3232c686b342b7e1a24c18313cfafd5410edda03392062a0206b591e93844b46",
+  "order": [
+    {
+      "bytes": 65447,
+      "path": "migrations/XORBB-PARTISAN-CHAIN-FRESH-MATCHED.sql",
+      "sha256": "b8333784020c0ca44fcde5992904fdc56eb941830c547eae4f9f8118de7c6980"
+    },
+    {
+      "bytes": 49261,
+      "path": "migrations/XORBB-MINOTAUR-SHELTER-PRESENTATION.sql",
+      "sha256": "65a66ffe48b2ea0841f93b947307e12fb67ef1adde575091110cdff6afc771e7"
+    }
+  ],
+  "source_manifest_sha256": "5df3501b3fe92d869be69be3bd8aad1ee508d35d3c265c5f4e2c27edee85c158",
+  "status": "NATIVE_ACCEPTED_WITH_DOCUMENTED_LIMITS"
+}
