@@ -1,5 +1,13 @@
 # EQEmu Database provenance and migrations
 
+## Current release for EQEmu r47
+
+Use the [matching PEQ database release](https://github.com/nightstalker6669/EQEmu-Database/releases/tag/peq-rof2-2026-11-29-default-era) with the [EQEmu r47 Windows or Linux runtime](https://github.com/nightstalker6669/EQEmu/releases/tag/rof2-ci-r47-a1-d7ac36f9b3a6). **Rain of Fear is the default era for fresh r47 installs.**
+
+**The full PEQ dump is for new, empty databases only.** This applies to both the standalone PEQ archive and the `database/full.sql` bundled with the server. Importing the dump into an existing database replaces tables and can destroy player data. Follow the [RoF2 installation guide](https://github.com/nightstalker6669/EQEmu/blob/develop/docs/rof2/INSTALL.md) to set up a fresh database.
+
+## Historical baseline
+
 This downstream package documents the database actually used to bootstrap this server: **PEQ dump 2025-09-28, schema9328**, imported on **2026-10-12** with EQEmu **v23.10.3**. It is not a fork of an upstream database source repository.
 
 The original [GitLab package file 232952944](https://gitlab.com/TheGrandLibrary/db.projecteq.net-dumps/-/package_files/232952944/download) is a 32,150,987-byte ZIP with SHA256:
@@ -22,4 +30,4 @@ The original post-import EQEmu updater reported database9328/binary9328 already 
 
 Future ordered migrations must preserve feature dependency order, original preimages, exact code compatibility, application status, disabled/proposed work, historical evidence and explicitly selected emulator defaults. A publication commit or schema version alone does not establish installed content or native acceptance.
 
-This first package contains documentation and hash inventories only. No archive redistribution or full SQL snapshot is included. Later downloadable snapshots will contain intended server content and version manifests, excluding accounts, characters, inventory, custody, credentials, logs, private paths and temporary QA artifacts. Baseline redistribution terms remain to be established before packaging the upstream dump. The dump's distribution date does not establish May 2013 historical accuracy.
+The original provenance package contained documentation and hash inventories only. The matched snapshots in GitHub Releases contain sanitized server content and version manifests. They exclude accounts, characters, player inventory and custody data, credentials, logs, private paths and temporary QA artifacts. The original dump’s distribution date does not establish May 2013 historical accuracy.
