@@ -1,0 +1,54 @@
+{
+  "scope": {
+    "client": "May 10, 2013 Rain of Fear 2",
+    "zone": "Valley of King Xorbb public version 0",
+    "task_ids": [
+      3040474,
+      3040475,
+      3040476
+    ],
+    "catalog_objectives": 47,
+    "achievement_id": 2075325,
+    "achievement_completion_criteria": [
+      23242,
+      23243,
+      23244
+    ]
+  },
+  "native_dev": {
+    "progression": "A clean ordinary player profile accepted and completed all three quests in order on the May client. Testing used scoped travel and combat assistance and resumed the same saved quest occurrences after fixes.",
+    "trail": "Earned and climbed the stock ladder, picked up the actual Forest Note, descended to the live bat wave and completed the remaining objectives.",
+    "deeper": "Completed all seven shelters, cooking and hand-ins, native Totem reveal and Facet loot, ring returns, and the final hand-in.",
+    "prison": "Defeated Sviir, followed the spirit, looted fifteen objective lenses, defeated Syrkl, recovered the rings and key, opened the two original cell doors, and returned both rings. The final hand-in earned Partisan of the Valley of King Xorbb.",
+    "syrkl": "The first successful defeat triggered an early test-weapon riposte. In a separate encounter after the original spawn naturally respawned and regenerated to full health, normal player engagement and nonlethal paced QA damage verified three, six and nine actual skulls on the 80%, 50% and 30% crossings.",
+    "presentation": "Native RoF2 rendered an original shelter as a canvas tent and the earned torch damaged another original shelter with the seven-credit objective unchanged. The same multiphasic crystal showed the stock blue shard under the Totem and returned to its hidden race outside the aura.",
+    "claims": {
+      "The Halfling Trail": {
+        "platinum": 225,
+        "aa_points": 3,
+        "normal_xp": 0
+      },
+      "We Have to Go Deeper": {
+        "platinum": 225,
+        "aa_points": 3,
+        "normal_xp": 1768176
+      },
+      "Escape From the Prison of Xorbb": {
+        "platinum": 225,
+        "aa_points": 3,
+        "normal_xp": 1768176
+      },
+      "verification": "Native earned reward selection and exact saved deltas. Each claim kept one earned completion occurrence and closed its choice."
+    }
+  },
+  "isolated_verified": {
+    "lens": "The live run verified lens loot. A completed lens click killing an eligible owned skull was verified in the LuaJIT harness: actual stage, correct consumed cast, correct caster and target, live encounter ownership, range and LOS are required; stale or repeated callbacks cannot kill another skull.",
+    "recovery": "Targeted tests covered the Forest Note-to-ground bat transition, rescue ring resumption with real nested-bucket behavior, and saved Syrkl ID rotation with stale-wave rejection."
+  },
+  "reconstruction_limits": {
+    "experience": "The two follow-up quests use a fixed 1,768,176 normal XP estimate based on the reported period 2–3% at level 98. The value is the lower 2% of the local level 98-to-99 span of 88,408,832, rounded down. Halfling Trail normal XP remains pending original evidence. The parent achievement has no separate configured payout.",
+    "stock_appearance": "The tent uses a stock Xorbb variant chosen for its fit. Original per-placement tent variations are unverified. Revealed crystals use the stock Xorbb CRS shard. The stock zone does not import the Hydra Crystal actor used by the prior local candidate.",
+    "scenes": "The ladder pose, authored dialogue, encounter timing and some placement and loot parameters are local reconstructions. Native scene evidence covers the verified public RoF2 route.",
+    "install": "Paired fresh-empty database and server runtime. Existing public releases and native client files remain separate."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "baseline_server": "05e03620ab8ead03a0632752be29fa1503319c63",
+  "database": "MariaDB 10.11, peq_full, latin1_swedish_ci",
+  "database_change": "Only the inherited default ruleset Expansion:CurrentExpansion row changes from 9 to 19. The AA era cap is enabled and the expansion mask remains 524287. The prior SQL is kept byte-for-byte. All normal quest and mission content flags, scripts and prerequisites are retained.",
+  "full_sql_sha256": "ad4f410cf8e74d41eaf9de06d6a0d5b18d476c1f618e6d6a04db4bb309bd16dd",
+  "limits": "AA eligibility was checked against the clean catalog and server gate, without a client login or grant. Inherited gameplay qualifications remain in NATIVE-QUALIFICATIONS.json.",
+  "scope": "Fresh empty installs. No existing character or server data migration.",
+  "tested": [
+    "Imported the complete seed into an empty database.",
+    "Ran the documented geometry import with the two missing public catalogs added and supplied hash-verified local housing EQGs and maps.",
+    "Generated shared memory with the released Linux binaries.",
+    "Started the stock supervisor with Login, World and two registered Zone processes. World and both Zones reported Rain of Fear (19).",
+    "Using the matching catalog and AA expansion predicate, verified Combat Agility rank 14 and a level-96 Rain of Fear Druid rank qualify, and a level-100 expansion-20 rank remains excluded."
+  ]
+}

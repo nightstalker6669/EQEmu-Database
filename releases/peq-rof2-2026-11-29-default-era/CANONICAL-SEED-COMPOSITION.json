@@ -1,0 +1,20 @@
+{
+  "base": {
+    "archive_sha256": "042c6393db428fb2db5b3d9a9d1e235c1b355cfba0cc2f933ad8596ef75787e1",
+    "commit": "49435a986254cd8c02c6481a5df2ae7d5951ccec",
+    "full_sql_sha256": "3232c686b342b7e1a24c18313cfafd5410edda03392062a0206b591e93844b46",
+    "release_tag": "peq-rof2-2026-11-28-xorbb-partisan"
+  },
+  "existing_volume_upgrade_supported": false,
+  "fresh_install_only": true,
+  "full_sql_sha256": "ad4f410cf8e74d41eaf9de06d6a0d5b18d476c1f618e6d6a04db4bb309bd16dd",
+  "order": [
+    {
+      "bytes": 430,
+      "path": "migrations/ROF2-FRESH-INSTALL-DEFAULT-ERA.sql",
+      "sha256": "df5a570d021032786ec14cfa955ab65e6f80a3aea9de6370dcf8dccaf6a16ae1"
+    }
+  ],
+  "source_manifest_sha256": "5df3501b3fe92d869be69be3bd8aad1ee508d35d3c265c5f4e2c27edee85c158",
+  "status": "FRESH_INSTALL_DEFAULT_ERA"
+}
