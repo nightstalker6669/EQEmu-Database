@@ -1,0 +1,20 @@
+{
+  "base": {
+    "archive_sha256": "2f5795b98556fae6359dd091fb03dc5c05b3450db51b0fc7b73004de1931e237",
+    "commit": "3043f613b8a6b0a00bd0233564a39881cdd9712e",
+    "full_sql_sha256": "ad4f410cf8e74d41eaf9de06d6a0d5b18d476c1f618e6d6a04db4bb309bd16dd",
+    "release_tag": "peq-rof2-2026-11-29-default-era"
+  },
+  "existing_volume_upgrade_supported_separately": true,
+  "fresh_install_only": true,
+  "full_sql_sha256": "c5924fd7a31c7cab821d5f0e4291c9fdf050209318bd6ed7e57cdf9d10a0caf1",
+  "order": [
+    {
+      "bytes": 42594,
+      "path": "migrations/rof2-breeding-ancients/BREEDING-ANCIENTS.sql",
+      "sha256": "991cb7404d1f4a4aaf11bebbb6ee5c38ccacb6c2647ae88b80b1a91ebc446bb2"
+    }
+  ],
+  "source_manifest_sha256": "9a00124239b83e8d1ac07a15fb68786c67ec36fd9a5d530b3f8edbeb5e957ce3",
+  "status": "NATIVE_ACCEPTED_WITH_DOCUMENTED_LIMITS"
+}

@@ -1,0 +1,25 @@
+{
+  "cash_rewards_cp": {
+    "3040488": 187500,
+    "3040489": 337500,
+    "3040490": 225000,
+    "3040491_per_player": 450000
+  },
+  "implementation_limits": [
+    "Scenes and placements are project-authored on the existing zone map.",
+    "GM staging and an existing QA mallet shortened incidental travel and combat. Native task actions earned the recorded credit.",
+    "Cache item pools are sourced. Local selection weights are reconstructed.",
+    "Regular XP, optional challenges, Zalikor\u2019s Lair and full Hero rewards are outside this release."
+  ],
+  "native": [
+    "An ordinary RoF2 character earned all three ordered Foreman Sukar tasks and completed Breeding Grounds Partisan.",
+    "One three-player party entered the separate version-21 instance through Glimkar and completed all seven objectives. The early cache attempt was refused.",
+    "All three members received the quest reward, six-hour replay timer, and Rise of the Ancients Hero component. Hero remained incomplete.",
+    "The field cache yielded one Quake Fist and one Median Dreadmote. Both persisted in the looter inventory after return and normal camp."
+  ],
+  "predecessor_qualifications": {
+    "sha256": "1dc7213cd6be532fd5ef6f0b06b8bd3db933171eedb1d27f58cb97853ea0732b",
+    "tag": "peq-rof2-2026-11-29-default-era"
+  },
+  "release": "Breeding Grounds Partisan and The Rise of the Ancients"
+}
