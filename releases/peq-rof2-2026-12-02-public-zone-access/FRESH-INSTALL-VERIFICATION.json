@@ -1,0 +1,11 @@
+{
+  "full_sql_sha256": "152756302ca7cae5db87662edb1b266f59d1508eebc34f1ace66b700994bacfe",
+  "predecessor_fresh_install_verification_sha256": "9c6db26682a7b5afbb6b31fc30f3d96d83d792d5114375ec29251d32e3e81459",
+  "runtime_evidence": "Database-only verification. Existing native gameplay scope is preserved from the paired predecessor.",
+  "schema_contract": {
+    "bots_version": 0,
+    "custom_version": 0,
+    "schema_version": 9338
+  },
+  "scope": "Exact published r51 full.sql with one guarded content addition. Fresh empty import on isolated MariaDB 10.11."
+}

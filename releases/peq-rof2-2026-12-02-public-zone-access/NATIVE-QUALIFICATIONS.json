@@ -1,0 +1,21 @@
+{
+  "evidence": "Exact fresh r51 and populated r51 verified for the nine min_status changes and 73 held controls.",
+  "instance_era_level_and_flag_gates": "Preserved",
+  "native_route_scope": "Some historical public base zones still lack working ingress in this release. This change verifies the admission field only.",
+  "predecessor_qualifications": {
+    "sha256": "aa17e2380033b7d66104060b67b3846d09b31364384cee18f454adbe1b18115f",
+    "tag": "peq-rof2-2026-12-02-xorbb-hero"
+  },
+  "release": "Public Zone Access",
+  "zone_ids": [
+    417,
+    418,
+    445,
+    481,
+    484,
+    487,
+    489,
+    490,
+    491
+  ]
+}
