@@ -1,0 +1,16 @@
+{
+  "implementation_limits": "Original project-authored encounters and dialogue on retained Xorbb terrain. Existing qualified gear/mote identities and local weights. Exact original completion coin, AA and XP unverified and unset; optional challenges outside scope.",
+  "native": {
+    "custody": "Six-hour replay timers and both archives, exact loot, all Hero credit persisted after ordinary public exits, camps and relog. Protected Xorbb Partisan and Rivervale archive/timers and prior history retained. No repeat grants. All fixtures normally offline.",
+    "encounters": "Seven real saved objectives for each of three members in both missions. Native cache early and repeat Open refused extra loot or progress. Find cache yielded Ear Pendant of the Pauper and Lesser Dreadmote. Return cache yielded Tail of Corpsehide and Greater Dreadmote.",
+    "find": "Unflagged-for-Partisan/Return requester accepted by Shimsham; completed in 753/v23. Bloodstone10019 and Star Ruby10032 on the intended guard corpses only; kills did not credit the Loot objectives.",
+    "hero": "Find-first verified sequences 1 and 3 with full Hero zero for all; after Return all three achieved complete Hero on real earned components.",
+    "method": "Actual native request, admission, progress, loot, exit and relog with authorized QA travel and combat pacing.",
+    "return": "Rivervale-only requester denied by Thistlebrush; true Partisan and Rivervale leader succeeded; completed in 753/v22."
+  },
+  "predecessor_qualifications": {
+    "sha256": "2331a80c1a834115564e53b58ddd8956553e2b8cbb8018d59c07cf5db6e9b347",
+    "tag": "peq-rof2-2026-12-02-battle-for-rivervale"
+  },
+  "release": "Xorbb Hero"
+}

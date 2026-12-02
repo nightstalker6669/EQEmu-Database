@@ -1,0 +1,20 @@
+{
+  "base": {
+    "archive_sha256": "cfb7a5c5fb4701e3151a46f47ccaaa9003a83368879afa85535716b57e7a2d6a",
+    "commit": "167f4f469ca15a233a61074cb23fda1920e2526d",
+    "full_sql_sha256": "dd2fdeb52656b6f2c63b16aae605925aa4012ea24294160268469c60bc6dbc46",
+    "release_tag": "peq-rof2-2026-12-02-battle-for-rivervale"
+  },
+  "existing_volume_upgrade_supported_separately": true,
+  "fresh_install_only": true,
+  "full_sql_sha256": "30e365cd529b61670c14f4a1de5c3c41fd38b258ab2e8cd9280ce5c2051953c9",
+  "order": [
+    {
+      "bytes": 70937,
+      "path": "migrations/rof2-xorbb-hero/XORBB-HERO.sql",
+      "sha256": "781d254aa1bdd38e46705d86fc66be6d19344c5b9e8fd804634e0f75d9e6bbb7"
+    }
+  ],
+  "source_manifest_sha256": "625a52bdf0953eeefcfe9d816d79ae83899939db5497c524c79995c919e313d6",
+  "status": "NATIVE_ACCEPTED_WITH_DOCUMENTED_LIMITS"
+}

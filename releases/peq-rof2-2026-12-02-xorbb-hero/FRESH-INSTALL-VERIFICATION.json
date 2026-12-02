@@ -1,0 +1,11 @@
+{
+  "full_sql_sha256": "30e365cd529b61670c14f4a1de5c3c41fd38b258ab2e8cd9280ce5c2051953c9",
+  "predecessor_fresh_install_verification_sha256": "f143d4800399fd41fa97e71b8780a93b96a49c2a2cff943c6b9295396c075a2e",
+  "runtime_evidence": "Existing dev RoF2 matched gameplay and custody are qualified in NATIVE-QUALIFICATIONS.json.",
+  "schema_contract": {
+    "bots_version": 0,
+    "custom_version": 0,
+    "schema_version": 9338
+  },
+  "scope": "Exact published r50 full.sql with one guarded content addition. Fresh empty import on isolated MariaDB 10.11."
+}
