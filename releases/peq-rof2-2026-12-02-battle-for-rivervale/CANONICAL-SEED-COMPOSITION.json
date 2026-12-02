@@ -1,0 +1,20 @@
+{
+  "base": {
+    "archive_sha256": "4d987d2f8f9bbb518da85b84b7411523607956c8b7b978b27c7dba2e9b0b4c7a",
+    "commit": "0c03d1f0472be3dc21f8f9fcadf286ea98587e41",
+    "full_sql_sha256": "033ae302ccb45364cd3f4bf038d9b13401f656b4f807f19cbe0f739ef8ae3b90",
+    "release_tag": "peq-rof2-2026-12-02-zalikors-lair"
+  },
+  "existing_volume_upgrade_supported_separately": true,
+  "fresh_install_only": true,
+  "full_sql_sha256": "dd2fdeb52656b6f2c63b16aae605925aa4012ea24294160268469c60bc6dbc46",
+  "order": [
+    {
+      "bytes": 37696,
+      "path": "migrations/rof2-rivervale/RIVERVALE.sql",
+      "sha256": "988c16b7b28eed3f71ab582c9e424f8501c44141d701f18cff2c73130660120f"
+    }
+  ],
+  "source_manifest_sha256": "8e519aaa208420bf7f07cbcc0bb7805b9e622b97d32cda0f21f405daf2e55446",
+  "status": "NATIVE_ACCEPTED_WITH_DOCUMENTED_LIMITS"
+}

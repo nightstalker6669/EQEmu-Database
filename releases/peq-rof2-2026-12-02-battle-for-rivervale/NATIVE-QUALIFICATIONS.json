@@ -1,0 +1,16 @@
+{
+  "implementation_limits": "Project-authored encounter and dialogue on existing terrain. Seven documented gear identities and four Dreadmotes with local weights. Exact original regular XP, coin and AA values unverified. Other missions and optional achievements outside this release.",
+  "native": {
+    "admission": "Unqualified ordinary group leader denied at stock Thistlebrush. Earned Partisan lead and regular party admitted via native request and go.",
+    "chest": "Early native Open refused. Valid Open yielded Rorce\u2019s Spike of Frenzied Swings 132929 and Lesser Dreadmote 76551. The looter retained both items after relog. Repeat Open yielded nothing extra.",
+    "custody": "Ordinary return, camps and relogs verified all three. Four loose expired NoRent samples naturally removed on login. Prior Partisan, Rise and Zalikor history, inventory custody and rewards otherwise retained.",
+    "instance": "Existing Xorbb terrain 753/v21, one three-member shared occurrence with all seven saved objectives.",
+    "method": "Native client request, access, quest actions, loot and return. Dev QA staging and incidental combat accelerated by authorized QA tools.",
+    "reward": "First Hero component only on each member; two later required components and full Hero remained incomplete. Six-hour replay timer observed. Direct coin, AA and XP payouts unset."
+  },
+  "predecessor_qualifications": {
+    "sha256": "44138b4521650beee91b697502226d14bbe1600eae7770382adab082d38d7bd9",
+    "tag": "peq-rof2-2026-12-02-zalikors-lair"
+  },
+  "release": "The Battle for Rivervale"
+}
