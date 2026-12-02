@@ -1,0 +1,16 @@
+{
+  "implementation_limits": "Locally authored instance route, dialogue, combat tuning and loot probabilities. Numerical regular XP unverified and unset. Optional encounter achievements unchanged. Repeat/replay constraints verified by isolated duplicate tests and one native occurrence.",
+  "native": {
+    "admission": "Ordinary Rise-only negative at Eyska, followed by qualified actual three-member shared request and assignment.",
+    "chest": "Early Open denied. One native qualified Open, Akyail\u2019s Precious and Median Dreadmote acquired through ordinary loot.",
+    "custody": "Ordinary public return and camps. All prior Rise archive, original inventory and unrelated histories independently conserved; six routine Slayer progress rows and standard GUID rekeys observed.",
+    "instance": "Breeding Grounds 757/v22, one actual group occurrence and seven saved objectives.",
+    "method": "Ordinary client offers, group operations, gates, objective completion, chest interaction and relog. Authorized GM staging teleports and QA mallet used for incidental travel and combat pacing.",
+    "rewards": "150 platinum, 2 AA, six-hour replay timer and both Hero components per member; all six grants recorded once and persisted after relog."
+  },
+  "predecessor_qualifications": {
+    "sha256": "712004818e4659a117dc1b312638ebda73422c889adefc9408cc37aeb62a5fcf",
+    "tag": "peq-rof2-2026-12-02-breeding-ancients"
+  },
+  "release": "Zalikor's Lair"
+}

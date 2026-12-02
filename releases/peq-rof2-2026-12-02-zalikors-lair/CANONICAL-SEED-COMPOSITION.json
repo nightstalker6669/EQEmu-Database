@@ -1,0 +1,20 @@
+{
+  "base": {
+    "archive_sha256": "e937ad8bbed48a087adaef515c640eb6fe5b8381a3c9ca09665801be804c1060",
+    "commit": "f8923fd78366e8f91bbc56231ff9f8de837e67a6",
+    "full_sql_sha256": "c5924fd7a31c7cab821d5f0e4291c9fdf050209318bd6ed7e57cdf9d10a0caf1",
+    "release_tag": "peq-rof2-2026-12-02-breeding-ancients"
+  },
+  "existing_volume_upgrade_supported_separately": true,
+  "fresh_install_only": true,
+  "full_sql_sha256": "033ae302ccb45364cd3f4bf038d9b13401f656b4f807f19cbe0f739ef8ae3b90",
+  "order": [
+    {
+      "bytes": 39881,
+      "path": "migrations/rof2-zalikor/ZALIKOR.sql",
+      "sha256": "bf6808cbd36e2c2f58f838b0480ca873498750dd3ec28283f666fbe552c33ec6"
+    }
+  ],
+  "source_manifest_sha256": "0c4daabac4c05ec2766facc2098967daff9b670dac6350309ec3a83badc8e8ad",
+  "status": "NATIVE_ACCEPTED_WITH_DOCUMENTED_LIMITS"
+}
