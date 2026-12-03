@@ -1,0 +1,20 @@
+{
+  "base": {
+    "archive_sha256": "c348331998992cdc409e42cd6c0f3405103e669f0a9c348a93e31f4f3b3a0bff",
+    "commit": "fb58040bacb0d20230ed21c778fadf7960f094f3",
+    "full_sql_sha256": "152756302ca7cae5db87662edb1b266f59d1508eebc34f1ace66b700994bacfe",
+    "release_tag": "peq-rof2-2026-12-02-public-zone-access"
+  },
+  "existing_volume_upgrade_supported_separately": true,
+  "fresh_install_only": true,
+  "full_sql_sha256": "0955bb2dba7fedf682e319ad6898b33d562e93ed2a14f0076e9d30ef6f804fe0",
+  "order": [
+    {
+      "bytes": 88951,
+      "path": "migrations/rof2-evantil/EVANTIL.sql",
+      "sha256": "22dfc3dba6a66b06451c198970741f595cc53f49b32066c97294e286a6f48264"
+    }
+  ],
+  "source_manifest_sha256": "cdcdf56e5e13818163453203b808a51ad5cf7e0bfc6c236475ae9aea8c2b3864",
+  "status": "NATIVE_ACCEPTED_WITH_DOCUMENTED_LIMITS"
+}

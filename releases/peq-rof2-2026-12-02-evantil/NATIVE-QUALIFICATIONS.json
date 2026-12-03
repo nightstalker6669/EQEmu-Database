@@ -1,0 +1,19 @@
+{
+  "implementation_limits": [
+    "Group scenes, dialogue, encounter profiles, minimum level and cache odds are project-authored.",
+    "QA used assisted routes for selected canopy and instance travel and a QA mallet for combat. Unassisted traversal and encounter difficulty remain unverified.",
+    "Optional challenges and the raid are outside scope.",
+    "Unverified regular experience and What a Mess completion payout remain unset.",
+    "Exact period loot weights are unavailable. Retained native loot item identities are grouped in local pools."
+  ],
+  "native": {
+    "hero": "Fear Not and Heart of the Oak each completed by the three-player group. Required activity, cache, rewards, six-hour replay, safe return and persistence verified.",
+    "partisan": "Fun with Fungus shared and all three solo tasks completed by the native lead. Ordinary Evantil to Beasts\u2019 Domain crossing and Yioan request path verified.",
+    "rewards": "Fun with Fungus and Searching for a Cure occurrence rewards were each 300 platinum and four AA. Forbidden Fruit paid 262 platinum and five gold. Fear Not and Heart of the Oak paid 375 and 450 platinum respectively."
+  },
+  "predecessor_qualifications": {
+    "sha256": "5e49500607137314a76d47ee16be4c1498a2dfee8fc224e9da5d5714105336a6",
+    "tag": "peq-rof2-2026-12-02-public-zone-access"
+  },
+  "release": "Evantil Partisan and Hero"
+}
