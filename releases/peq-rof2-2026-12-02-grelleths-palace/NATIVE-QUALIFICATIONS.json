@@ -1,0 +1,19 @@
+{
+  "implementation_limits": [
+    "Shared task fieldwork, mission scenes, dialogue, and encounter profiles are project-authored.",
+    "QA used assisted positioning inside layouts and a QA weapon. Unassisted route and fight difficulty remain unverified.",
+    "Double Trouble payout and exact standard experience are unspecified. Fixed alternate advancement payouts are unset.",
+    "Loot probabilities are local choices. Raid and optional challenges are outside scope."
+  ],
+  "native": {
+    "hero": "The Machinations of Kotul and The Queen\u2019s Decree were completed by three players, including admission gates, caches, ordinary exits, six-hour replay and saved progress after relog.",
+    "partisan": "All six public shared tasks and earned offers were verified on the May RoF2 client.",
+    "public_access": "An ordinary status-zero player crossed from Shard\u2019s Landing into public Grelleth through the existing door.",
+    "rewards": "Covered quest cash totaled 1,200 platinum per participant. Both mission caches yielded one listed gear item and one Dreadmote."
+  },
+  "predecessor_qualifications": {
+    "sha256": "f88231f0ee49ad40bbccd5b05b2ad5b1b73aa892885312aa2b1e64523e8c8e13",
+    "tag": "peq-rof2-2026-12-02-evantil"
+  },
+  "release": "Grelleth\u2019s Palace Partisan and Hero"
+}

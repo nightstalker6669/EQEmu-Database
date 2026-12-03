@@ -1,0 +1,20 @@
+{
+  "base": {
+    "archive_sha256": "fa82ea361db506329f4410cf76a4558fe24ced72a1836c7ead675fb48e4fbc41",
+    "commit": "6700959e4477501000c553f0d585f2d4994257c7",
+    "full_sql_sha256": "0955bb2dba7fedf682e319ad6898b33d562e93ed2a14f0076e9d30ef6f804fe0",
+    "release_tag": "peq-rof2-2026-12-02-evantil"
+  },
+  "existing_volume_upgrade_supported_separately": true,
+  "fresh_install_only": true,
+  "full_sql_sha256": "92bfc6f573d09a6638ec78e4d60baef39a03e9e7337770798a7b66de2bbaa502",
+  "order": [
+    {
+      "bytes": 102207,
+      "path": "migrations/rof2-grelleths-palace/GRELLETH.sql",
+      "sha256": "76bffc1e443c1f615e84560e42774564387d0f28503d1f8f05560ea5aa512ee6"
+    }
+  ],
+  "source_manifest_sha256": "8b90958121ce61f0fdb6bf4fbce21dd1e1f593ca11c27dee733e0065eceaa35a",
+  "status": "NATIVE_ACCEPTED_WITH_DOCUMENTED_LIMITS"
+}
