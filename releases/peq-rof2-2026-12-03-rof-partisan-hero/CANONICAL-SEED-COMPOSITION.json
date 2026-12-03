@@ -1,0 +1,20 @@
+{
+  "base": {
+    "archive_sha256": "31bba4ffbfba7a37b6b40dd8de1eb4af8b00db2f298b6fb1d3ac4cc5749b5341",
+    "commit": "14258600711e303fc7c62bf5dc619cefd53cc791",
+    "full_sql_sha256": "d5271ff4ed78496d1b3c2ed8f2b98f8ecfde2d24a733e55a296db532970d25af",
+    "release_tag": "peq-rof2-2026-12-03-chapterhouse-of-the-fallen"
+  },
+  "existing_volume_upgrade_supported_separately": true,
+  "fresh_install_only": true,
+  "full_sql_sha256": "85885791d4b5f7e16a952e9ba31d71b344bea82b1641dcdb40f332d65da79435",
+  "order": [
+    {
+      "bytes": 506293,
+      "path": "migrations/rof2-final-may-partisan-hero/FINAL-MAY.sql",
+      "sha256": "d10c8350831c882de8ccc586457038df478fdaf3ed5120e80e2ba4786a0cf68c"
+    }
+  ],
+  "source_manifest_sha256": "e846a4204b271152337135ffe6fd849f7ca44768bc29b714e09a18c3f323ba6f",
+  "status": "NATIVE_ACCEPTED_WITH_DOCUMENTED_LIMITS"
+}

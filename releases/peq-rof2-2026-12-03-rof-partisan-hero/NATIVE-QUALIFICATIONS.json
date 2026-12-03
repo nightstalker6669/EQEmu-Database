@@ -1,0 +1,22 @@
+{
+  "implementation_limits": [
+    "Fieldwork, dialogue, mission scenes and encounter profiles are project-authored. Cache probabilities are local design choices.",
+    "QA used supported travel and combat aids. Unassisted traversal and encounter difficulty remain unverified.",
+    "The historical identity of the East Wastes shield switch is unverified. This implementation uses the existing dormant crystal interaction.",
+    "Kael merit is authored and bounded. Numeric regular XP, AA and unverified fixed cash were left unset. Optional and raid content is outside scope.",
+    "The existing Shard\u2019s Landing Partisan chain was earned separately under the predecessor and does not count among the 29 added tasks."
+  ],
+  "native": {
+    "achievements": "Both aggregate Hero achievements passed. Lesser Hero was awarded to the two players with all nine zone credits, and withheld from the partial player. Hero of the Shadow of Fear went to all three eligible players.",
+    "coverage": "29 tasks and 144 objective checkpoints across Chelsith Reborn, Plane of Shadow, Shard\u2019s Landing, East Wastes, Kael Drakkel and Crystal Caverns. Thirteen personal tasks, four public shared tasks and twelve group missions.",
+    "custody": "All four testers camped normally. A lead relog verified retained loot and saved achievements.",
+    "gates": "Native unassigned shield denial and assigned shield entry in East Wastes. Kael admission denied before a real qualifying kill, then durable Dragon Death Keep faction earned while both rival factions remained unchanged. All twelve ordinary mission admissions and returns passed.",
+    "public_access": "Ordinary East Wastes and Crystal Caverns crossings passed in this run. Chelsith Reborn and Plane of Shadow retain prior native portal proofs and used directed staging in this run. Kael used incidental directed public travel.",
+    "rewards": "Earned quest cash was 4,987 platinum and 5 gold for the lead and 3,000 platinum each for the other group members. Twelve caches yielded 26 gear, Dreadmote and bonus progression items. All thirty-six six-hour replay timers persisted."
+  },
+  "predecessor_qualifications": {
+    "sha256": "a3437015b989ffdfe8f2425fb4b01014a0206bfc7351ff135aa46ff9ee77123d",
+    "tag": "peq-rof2-2026-12-03-chapterhouse-of-the-fallen"
+  },
+  "release": "Final May Rain of Fear Partisan and Hero"
+}
