@@ -1,0 +1,20 @@
+{
+  "base": {
+    "archive_sha256": "9b1b3e5854f332fa7aa736cb3932c87e625d822ad4a12ae48b0bdc0e2ed6232a",
+    "commit": "071580667d3ab922e2ede7e6960d7db11a17b89e",
+    "full_sql_sha256": "92bfc6f573d09a6638ec78e4d60baef39a03e9e7337770798a7b66de2bbaa502",
+    "release_tag": "peq-rof2-2026-12-02-grelleths-palace"
+  },
+  "existing_volume_upgrade_supported_separately": true,
+  "fresh_install_only": true,
+  "full_sql_sha256": "d5271ff4ed78496d1b3c2ed8f2b98f8ecfde2d24a733e55a296db532970d25af",
+  "order": [
+    {
+      "bytes": 94357,
+      "path": "migrations/rof2-chapterhouse-of-the-fallen/CHAPTERHOUSE.sql",
+      "sha256": "0b9f15c59d1de4c58984609e77cc08db33befbd9572e932ac7fef8bf0370b2fc"
+    }
+  ],
+  "source_manifest_sha256": "cf92a010b3d6a96e90a7d91607719ae2899e1d428d7491a50928c4541330359c",
+  "status": "NATIVE_ACCEPTED_WITH_DOCUMENTED_LIMITS"
+}

@@ -1,0 +1,20 @@
+{
+  "implementation_limits": [
+    "Fieldwork, dialogue, mission scenes, and encounter profiles are project-authored.",
+    "QA used assisted positioning and a QA weapon. Unassisted traversal and encounter difficulty remain unverified.",
+    "The inherited Grelleth return door failed during staging. The native Chapterhouse entrance and both Chapterhouse mission exits passed.",
+    "No supported exact regular XP or fixed alternate advancement payout. The raid and optional challenges are outside scope.",
+    "Loot probabilities are local choices."
+  ],
+  "native": {
+    "hero": "Run, You Fools! and A Matter of Life and Death were completed by three players, with earned admission, native cache opens, normal exits, six-hour replay and post-relog verification.",
+    "partisan": "Six personal completions, including three real nested tasks, earned the native Partisan achievement on the lead. Burning Dead Robes click and disguise-gated dialogue were tested.",
+    "public_access": "Status-zero players used an existing Shard\u2019s Landing door to enter public Chapterhouse.",
+    "rewards": "The lead earned 1,162 platinum and 5 gold total plus the Operation reward item. Other group members earned 450 platinum each. Both caches yielded one documented gear item and one Dreadmote."
+  },
+  "predecessor_qualifications": {
+    "sha256": "c783059c05e54572f9c6c4e05b5758297b0caae9cdeb9761e9c3c158ab8039b9",
+    "tag": "peq-rof2-2026-12-02-grelleths-palace"
+  },
+  "release": "Chapterhouse of the Fallen Partisan and Hero"
+}
