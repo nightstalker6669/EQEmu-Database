@@ -1,0 +1,17 @@
+{
+  "implementation_limits": [
+    "The four encounters are project-authored compatible content. Native testing used directed incidental travel and combat aids.",
+    "The tested roster had six characters. The authored expedition limits are 6\u201354 characters, six hours and a five-day lockout.",
+    "Caches are transient after opening. Victory receipts and progression persist."
+  ],
+  "native": {
+    "coverage": "Four raid expeditions: High Priest Syltetzalvek, The Madness of King Tormax, Danela\u2019s Stand and Zeixshi-Kar\u2019s Shard.",
+    "custody": "23 saved victory receipts, 48 five-day expedition lockouts and 36 saved cache items. One Shard absentee received the expedition lockouts without a victory receipt or cache access. Earned awards and saved currency were checked after camps and a lead relog.",
+    "gates": "The RoF2 client verified denial with one earned East Wastes raid credential and admission with both earned credentials. Pinned LuaJIT verified denial with zero raid credentials. Earlier group content was preserved."
+  },
+  "predecessor_qualifications": {
+    "sha256": "8df4fc4fb751646888e35fbe7ecbb7329951a7d8cad8cde05697b1227f369d61",
+    "tag": "peq-rof2-2026-12-03-rof-mercenary"
+  },
+  "release": "May Rain of Fear Tier 1 raids"
+}

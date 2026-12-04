@@ -1,0 +1,25 @@
+{
+  "base": {
+    "archive_sha256": "dcec80d4ed3168de682dd1025a1b731ab8eb96dbc92045c56713e14b206c1df1",
+    "commit": "c401e24e946cd542673c173c10401c76c3aeaa02",
+    "full_sql_sha256": "553e87e4c76e43842131474ba0d0467ddb91039e0ce908b0b58f1f18faea02de",
+    "release_tag": "peq-rof2-2026-12-03-rof-mercenary"
+  },
+  "existing_volume_upgrade_supported_separately": true,
+  "fresh_install_only": true,
+  "full_sql_sha256": "c25f578211c481308a69e648af371fe432e9db82f8d81617051d77763fda6d3e",
+  "order": [
+    {
+      "bytes": 746,
+      "path": "migrations/rof2-may-tier1-raids/TIER1-RECEIPT-SCHEMA.sql",
+      "sha256": "0134ed5f18633478fc445c6a3ad30641b070d86485489c4c7e7e74fbf3d55bf8"
+    },
+    {
+      "bytes": 92273,
+      "path": "migrations/rof2-may-tier1-raids/TIER1-CATALOG.sql",
+      "sha256": "4455ce9eda08f29ef43d5bd41e1b533b1809247af5de920aa6ab366a75aef3dc"
+    }
+  ],
+  "source_manifest_sha256": "52e29fe86da8dd1239c2a2d23db83f68bab15d608473c074d6f382215f9cc3e7",
+  "status": "NATIVE_ACCEPTED_WITH_DOCUMENTED_LIMITS"
+}
