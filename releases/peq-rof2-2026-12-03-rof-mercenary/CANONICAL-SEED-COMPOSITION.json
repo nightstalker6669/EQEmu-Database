@@ -1,0 +1,20 @@
+{
+  "base": {
+    "archive_sha256": "dd5fb49f350abd9cd7bf9f87b10f2c5211f74022fc820b539f65627f9745bf40",
+    "commit": "b8df5526acb0f038bdec1a115aac56e4153852db",
+    "full_sql_sha256": "85885791d4b5f7e16a952e9ba31d71b344bea82b1641dcdb40f332d65da79435",
+    "release_tag": "peq-rof2-2026-12-03-rof-partisan-hero"
+  },
+  "existing_volume_upgrade_supported_separately": true,
+  "fresh_install_only": true,
+  "full_sql_sha256": "553e87e4c76e43842131474ba0d0467ddb91039e0ce908b0b58f1f18faea02de",
+  "order": [
+    {
+      "bytes": 318632,
+      "path": "migrations/rof2-may-mercenary/MERCENARY.sql",
+      "sha256": "15b6b57267de72549073d1d0060b946af611432ed8ff59b12f6b93eb2650de0e"
+    }
+  ],
+  "source_manifest_sha256": "5c7e7c827f2b9ab1e37bc5b3293aedd63dc77b4d15182e528044ffd9be4aced1",
+  "status": "NATIVE_ACCEPTED_WITH_DOCUMENTED_LIMITS"
+}

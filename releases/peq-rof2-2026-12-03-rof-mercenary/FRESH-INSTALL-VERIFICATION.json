@@ -1,0 +1,12 @@
+{
+  "full_sql_sha256": "553e87e4c76e43842131474ba0d0467ddb91039e0ce908b0b58f1f18faea02de",
+  "predecessor_fresh_install_verification_sha256": "a8f624d1af188f88ae543b49170f2a5890a07a9604d06514dce78c211b7837bc",
+  "r52_public_zone_access_regression": "All nine public status corrections and the 73 remaining status controls preserved.",
+  "runtime_evidence": "Native gameplay acceptance is qualified in NATIVE-QUALIFICATIONS.json.",
+  "schema_contract": {
+    "bots_version": 0,
+    "custom_version": 0,
+    "schema_version": 9338
+  },
+  "scope": "Exact published r56 full.sql with one guarded content addition. Fresh empty import on isolated MariaDB 10.11."
+}

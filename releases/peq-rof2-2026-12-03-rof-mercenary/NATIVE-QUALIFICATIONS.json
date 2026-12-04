@@ -1,0 +1,21 @@
+{
+  "implementation_limits": [
+    "Routes, dialogue and added contacts are project-authored compatible content. Native testing used supported staging and combat aids.",
+    "Numeric experience, fixed AA and unconfirmed cash were left unset. Fear Begins at Home has the observed item and cash; unverified faction awards were left unset.",
+    "Two Asupi food items auto-consumed by the stock client can be replaced one at a time for their outstanding hand-ins. Existing item, loot and task catalog rows were preserved.",
+    "Otherworldly Vision has inherited unsupported visual SPA effects; its native timed eligibility passed.",
+    "Optional challenge, existing Xorbb Mercenary content and July progression are outside this addition."
+  ],
+  "native": {
+    "achievements": "Champion of Shadow of Fear earned with all four child achievements. Lesser Champion of Rain of Fear remained partial at 14 of 18 on the tested lead.",
+    "backfill": "One genuine predecessor Frostcoats archive credited on the same character\u2019s ordinary relog without a duplicate payout. The other existing Jilare tasks continued with their saved progress.",
+    "coverage": "95 required slots across ten zones, including 87 added quests, eight inherited Jilare quests, and twelve shared quests. Ten zone Mercenary achievements earned.",
+    "custody": "All four testers camped normally. A representative native relog and independent database readback verified saved records and item and currency custody.",
+    "gates": "Native Crystal prerequisite chain, Kael timed vision and kill eligibility, and scoped Asupi ingredient recovery verified. Asupi completed the original accepted quest through the two outstanding deliveries and a final hail."
+  },
+  "predecessor_qualifications": {
+    "sha256": "a001ecea6a5cd6d1d639b0ae9281c17cde4100718de4d728905bfccbd4a9db8a",
+    "tag": "peq-rof2-2026-12-03-rof-partisan-hero"
+  },
+  "release": "May Rain of Fear Mercenary"
+}
