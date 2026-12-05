@@ -1,0 +1,25 @@
+{
+  "base": {
+    "archive_sha256": "c1f55d52f8c8fcb8fc581bf64120ef6cad662c1c5b8d345f0ea4f4c566332f44",
+    "commit": "febea3d4cfe08700202a40bc018919176cb874be",
+    "full_sql_sha256": "c25f578211c481308a69e648af371fe432e9db82f8d81617051d77763fda6d3e",
+    "release_tag": "peq-rof2-2026-12-04-rof-tier1-raids-corrected"
+  },
+  "existing_volume_upgrade_supported_separately": true,
+  "fresh_install_only": true,
+  "full_sql_sha256": "3f9d79c4bafa4138a89d62780f0e1727fad5c869849522d23ad9b3b1c292cef6",
+  "order": [
+    {
+      "bytes": 4974,
+      "path": "migrations/rof2-may-tier2-raids/TIER2-RECEIPT-SCHEMA.sql",
+      "sha256": "4e4168e55e8fea76789aad20d5a5f3a75d779236e876a7f757abe4a22d19f69b"
+    },
+    {
+      "bytes": 187820,
+      "path": "migrations/rof2-may-tier2-raids/TIER2-CATALOG.sql",
+      "sha256": "0b5380db24a5a4781132bed930d200ac3825ce2ef296dd619121f446bad84754"
+    }
+  ],
+  "source_manifest_sha256": "4427e051896e918046d2ebf78a5fa0d5ca94f1bf24b0fa1d3a5dea3e5c38d2e1",
+  "status": "NATIVE_ACCEPTED_WITH_DOCUMENTED_LIMITS"
+}

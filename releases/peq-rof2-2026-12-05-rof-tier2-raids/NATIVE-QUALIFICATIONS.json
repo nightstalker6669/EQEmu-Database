@@ -1,0 +1,19 @@
+{
+  "hero_of_fear_correction": {
+    "scope": "The corrected catalog makes Velishan optional for Hero of Fear and keeps Velishan required for Breeding Grounds Conqueror.",
+    "verification": "The extracted production evaluator was tested against recorded native progress: three qualifying wins do not award Hero of Fear and four award it without Velishan. The original native run used the prior catalog and awarded Hero of Fear only after Velishan. Existing awards and timestamps were preserved."
+  },
+  "implementation_limits": [
+    "The encounters are project-authored compatible content. Native testing used incidental travel and combat assistance."
+  ],
+  "native": {
+    "coverage": "Eight raid events across six expeditions, including three ordered events within one Valley of King Xorbb expedition.",
+    "custody": "Six participants earned all eight raid victories. Saved victory receipts, event caches, lockouts, currency and final camps were verified.",
+    "gates": "The RoF2 client verified Xorbb denial at three qualifying victories and admission at four before Velishan. Character prerequisites for the QA roster included two explicitly staged fixture prerequisites. Those fixture rows are excluded from release data."
+  },
+  "predecessor_qualifications": {
+    "sha256": "3c48c3e4c4cc1e57b098b5a1d1dec6b4bdc08ed9a5bd263791e5dc99d565d7a0",
+    "tag": "peq-rof2-2026-12-04-rof-tier1-raids-corrected"
+  },
+  "release": "May Rain of Fear Tier 2 raids"
+}
