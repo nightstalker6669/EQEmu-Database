@@ -1,0 +1,25 @@
+{
+  "base": {
+    "archive_sha256": "1639b3c18b1f3502304ecd57ac2916203e06fe96054ffa45477d402895380ffb",
+    "commit": "7e8b435c79bb26a2b3ed29b8e51a981f9095547f",
+    "full_sql_sha256": "cd6d151272f42331c1436c14a29b702575cbe88c0d12dde1a3c42891770a22a5",
+    "release_tag": "peq-rof2-2026-12-05-rof-tier3-raids"
+  },
+  "existing_volume_upgrade_supported_separately": true,
+  "fresh_install_only": true,
+  "full_sql_sha256": "55c210a44ba5f11580b958a6b8b2f5f42362776ef3d59195fcda50345e417e0b",
+  "order": [
+    {
+      "bytes": 3467,
+      "path": "migrations/rof2-corrupted-tov/CORRUPTED-TOV-RECEIPT-SCHEMA.sql",
+      "sha256": "45aa5253d1698a0a5ee25c8e3e924e4638ad71f56b8e95c2ed9b67f6f342b9d5"
+    },
+    {
+      "bytes": 286080,
+      "path": "migrations/rof2-corrupted-tov/CORRUPTED-TOV-CATALOG.sql",
+      "sha256": "b05779f98fda7c277bc06f80e596e45125421dbe7608dd898decb310cda6c006"
+    }
+  ],
+  "source_manifest_sha256": "2f22225f30720927567364388514cef2936ea79ce4a6a72e45702d29e9cce5e6",
+  "status": "NATIVE_ACCEPTED_WITH_DOCUMENTED_LIMITS"
+}

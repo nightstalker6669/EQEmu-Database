@@ -1,0 +1,15 @@
+{
+  "implementation_limits": [
+    "The encounters are project-authored compatible content. Native QA used assisted travel and combat. The test qualifies the saved victories, not unassisted client navigation or retail-scale difficulty."
+  ],
+  "native": {
+    "coverage": "All thirteen encounters were completed in one assigned expedition by an ordinary six-account mixed raid.",
+    "custody": "Six characters earned the local Conqueror and 10 Crystallized Fear each from Vulak only. Four also earned Lesser Conqueror. All thirteen named victory locks and the replay lock persisted for each member. Aaryonar, Dagarn the Destroyer and Vulak had ordinary native cache opens and loot; the other ten caches remained unopened.",
+    "gates": "An ordinary leader with no previous Rain of Fear raid wins requested and entered in RoF2. The completely unflagged six-member configuration was verified offline."
+  },
+  "predecessor_qualifications": {
+    "sha256": "0e423632a114f7ee8b4faee112f3db5e6d4d5c46403624c41eed9e6ef8082111",
+    "tag": "peq-rof2-2026-12-05-rof-tier3-raids"
+  },
+  "release": "Corrupted Temple of Veeshan"
+}
