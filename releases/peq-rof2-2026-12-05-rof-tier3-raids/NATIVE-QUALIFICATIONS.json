@@ -1,0 +1,15 @@
+{
+  "implementation_limits": [
+    "The encounters are project-authored compatible content. Native testing used scoped travel and combat assistance. The complete historical loot roll distribution was outside the native test."
+  ],
+  "native": {
+    "coverage": "Champions of the People in Chelsith Reborn and Dispelling the Shadows in Plane of Shadow.",
+    "custody": "Both local Conquerors and 20 Shadowstone each persisted for all six winners. Conqueror of Shadow of Fear was partial after Chelsith and awarded after Plane of Shadow. Native testing verified six-player rewards, five-day replay and victory lockouts, and one representative item from each of the three caches, including Brell\u2019s Shadow.",
+    "gates": "The RoF2 client verified Plane of Shadow denial before Chelsith and ordinary admission afterward for the same six players who had genuinely won all three Xorbb raid events. Isolated Lua and MariaDB tests verified each missing Xorbb victory separately."
+  },
+  "predecessor_qualifications": {
+    "sha256": "79fceef09d9152c27e05689e86300bc3f8aab1069caece5003f69b842a6fbf5a",
+    "tag": "peq-rof2-2026-12-05-rof-tier2-raids"
+  },
+  "release": "May Rain of Fear Tier 3 raids"
+}
