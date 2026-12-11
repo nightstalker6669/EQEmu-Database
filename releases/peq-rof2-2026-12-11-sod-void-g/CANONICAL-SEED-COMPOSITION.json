@@ -1,0 +1,25 @@
+{
+  "base": {
+    "archive_sha256": "2e8d3d452c7c19120fdc97f8dfc4ac1c0f6cbdb3f1a4901153b5a652b2693e70",
+    "commit": "ef2446abc66fafaa00ff41d02ca7ee7c3023fb5c",
+    "full_sql_sha256": "72e6bda5295b5d10a0407166b728cc4b6082f0fd57e613b61277a7743eb7c99d",
+    "release_tag": "peq-rof2-2026-12-11-sod-void-f"
+  },
+  "existing_volume_upgrade_supported_separately": true,
+  "fresh_install_only": true,
+  "full_sql_sha256": "d1437b44fafe1bce870d02d1d5d27d1cf7f00cb6d1a4c1e5f2b27442de499683",
+  "order": [
+    {
+      "bytes": 3932,
+      "path": "migrations/sod-void-g/VOID-G-R63-RECEIPT-SCHEMA.sql",
+      "sha256": "9fd46ba52d6b40595915615710724c030ca12a91077b689fe18c0c0f2594cad1"
+    },
+    {
+      "bytes": 248234,
+      "path": "migrations/sod-void-g/VOID-G-R63-CATALOG-V2.sql",
+      "sha256": "31dfbe2cb8641371efcbbbc71d9d4d7b305b2ffacbf16ff277c96d594279d72f"
+    }
+  ],
+  "source_manifest_sha256": "9e29e0c1aaf716b1fa29067c15c33242c7f1e6c9778aab5106eef07055e21355",
+  "status": "NATIVE_ACCEPTED_WITH_DOCUMENTED_LIMITS"
+}

@@ -1,0 +1,15 @@
+{
+  "implementation_limits": [
+    "The encounters and loot implementation are project-authored. Native QA used assisted travel and combat and a six-player raid. Five helpers temporarily received the preexisting Discord-access prerequisite in dev only. The prerequisite markers were removed after testing.",
+    "An early dev NPC faction defect was corrected prospectively. The native follow-up verified neutral faction behavior on the corrected catalog. No test character data is included."
+  ],
+  "native": {
+    "coverage": "An ordinary Wizard with previously earned Void F completed Stardouser, three normal-mode Korafax victories, and the seven ordered Tower of Discord encounters. Six players looted physical Tower Keys and entered through the stock Tower route.",
+    "custody": "Brekt opened Void G for the Wizard. Mindfreeze Rank I was purchased in Void G for 165 Chronobines, scribed and retained after an ordinary relog."
+  },
+  "predecessor_qualifications": {
+    "sha256": "6711c2bfcbe12aae70a2812fb28385d06d9c4929f963fb65a5bde58812ff6722",
+    "tag": "peq-rof2-2026-12-11-sod-void-f"
+  },
+  "release": "Seeds of Destruction Void G"
+}

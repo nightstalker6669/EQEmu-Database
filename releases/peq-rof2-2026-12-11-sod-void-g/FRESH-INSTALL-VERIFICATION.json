@@ -1,0 +1,12 @@
+{
+  "full_sql_sha256": "d1437b44fafe1bce870d02d1d5d27d1cf7f00cb6d1a4c1e5f2b27442de499683",
+  "predecessor_fresh_install_verification_sha256": "ca71b1f6453f8b7f33f2649cb8fbcddfe95ddd27669d8f369a3dc0855b4c639f",
+  "r52_public_zone_access_regression": "All nine public status corrections and the 73 remaining status controls preserved.",
+  "runtime_evidence": "Native gameplay acceptance is qualified in NATIVE-QUALIFICATIONS.json.",
+  "schema_contract": {
+    "bots_version": 0,
+    "custom_version": 0,
+    "schema_version": 9338
+  },
+  "scope": "Exact published r63 full.sql followed by the receipt schema and guarded Void G catalog. Canonical fresh installation seed. Import and boot verification are recorded separately."
+}
