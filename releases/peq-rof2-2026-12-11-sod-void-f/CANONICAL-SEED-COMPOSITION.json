@@ -1,0 +1,20 @@
+{
+  "base": {
+    "archive_sha256": "5dc8e8676fa87e6b2cb1020350ce58c446d3af0a294b9c5d9c6e8a08c1bfab43",
+    "commit": "bb56ec7e2f8813d48e0571494b2b1e291a1b1c9b",
+    "full_sql_sha256": "55c210a44ba5f11580b958a6b8b2f5f42362776ef3d59195fcda50345e417e0b",
+    "release_tag": "peq-rof2-2026-12-05-corrupted-tov"
+  },
+  "existing_volume_upgrade_supported_separately": true,
+  "fresh_install_only": true,
+  "full_sql_sha256": "72e6bda5295b5d10a0407166b728cc4b6082f0fd57e613b61277a7743eb7c99d",
+  "order": [
+    {
+      "bytes": 129982,
+      "path": "migrations/sod-void-f/VOID-F-CATALOG.sql",
+      "sha256": "2129f95d356167bd55f2dc5fa1072d4aa2b71538b3f73b7e532a5d965b23793a"
+    }
+  ],
+  "source_manifest_sha256": "f79b919b457c9de8f9f31f5bbcf3cd5f4466c152957449bd7aa91f0266528761",
+  "status": "NATIVE_ACCEPTED_WITH_DOCUMENTED_LIMITS"
+}

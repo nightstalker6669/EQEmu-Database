@@ -1,0 +1,21 @@
+{
+  "implementation_limits": [
+    "The content is project-authored. Native QA used assisted incidental travel and combat. Void G, Stardouser, Discord Tower and raids are outside the release scope."
+  ],
+  "native": {
+    "coverage": "Players earned and saved all eleven Kuua and Korafax tasks through Meeting Adjourned, including five assigned group expeditions. A Kuua-only wizard remained in Void E.",
+    "purchase": "A wizard earned Void F, bought Twincast Rank I for exactly 195 Chronobines, consumed the scroll by scribing, and retained the spell after relog.",
+    "recovery": "Native QA verified the corrected guide and expedition return paths and finished the Riftseeker hand-in using the original brewed potion after correcting its NPC selector."
+  },
+  "predecessor_qualifications": {
+    "sha256": "633bc7d74bc5a78ed82eed9984a3b4ba5f0f377e37df5d1209bcefda7d85a227",
+    "tag": "peq-rof2-2026-12-05-corrupted-tov"
+  },
+  "prospective_reward": {
+    "chronobines": 30,
+    "legacy_item": "Received in the native run.",
+    "task": "You Pay the Price",
+    "verification": "The future currency award is qualified by the exact production reward path, isolated catalog verification and a verified task reload. The native completion preceded the correction and received no 30-Chronobine award or backpay."
+  },
+  "release": "Seeds of Destruction Void F"
+}

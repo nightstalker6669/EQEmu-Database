@@ -1,0 +1,12 @@
+{
+  "full_sql_sha256": "72e6bda5295b5d10a0407166b728cc4b6082f0fd57e613b61277a7743eb7c99d",
+  "predecessor_fresh_install_verification_sha256": "3354a554606160c8318686255daa0a1f93b95602ce7445260fd30b7d09810faa",
+  "r52_public_zone_access_regression": "The new member leaves all nine r52 public settings and their 73 retained controls unchanged.",
+  "runtime_evidence": "Native gameplay and the prospective reward correction are qualified in NATIVE-QUALIFICATIONS.json.",
+  "schema_contract": {
+    "bots_version": 0,
+    "custom_version": 0,
+    "schema_version": 9338
+  },
+  "scope": "The exact published r62 SQL is preserved as the prefix. One guarded data-only Void F catalog member follows."
+}
