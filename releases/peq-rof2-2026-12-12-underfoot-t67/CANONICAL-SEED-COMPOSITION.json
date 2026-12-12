@@ -1,0 +1,25 @@
+{
+  "base": {
+    "archive_sha256": "a02c111affe43b9536b3a9684d3535d481840dc7b17aa0945ef34cf29363e40f",
+    "commit": "4ed48b873679f8d85ca8e73d9668fd601ced081c",
+    "full_sql_sha256": "d1437b44fafe1bce870d02d1d5d27d1cf7f00cb6d1a4c1e5f2b27442de499683",
+    "release_tag": "peq-rof2-2026-12-11-sod-void-g"
+  },
+  "existing_volume_upgrade_supported_separately": true,
+  "fresh_install_only": true,
+  "full_sql_sha256": "4fcfd8dfdd131ae148d5b67934f50ea77bfa80ef40461212089efa843cc8cc15",
+  "order": [
+    {
+      "bytes": 517,
+      "path": "migrations/underfoot-t67/UNDERFOOT-R64-ATTENDANCE-SCHEMA.sql",
+      "sha256": "34f973d5d6431a595a5321a9b5e222deae1b39f7f5b2d58e8c9452b526d872d2"
+    },
+    {
+      "bytes": 284326,
+      "path": "migrations/underfoot-t67/UNDERFOOT-R64-CATALOG.sql",
+      "sha256": "3430075fd34d90b4752893e3d7097c1cb504c713dc76824938a866a4d3e3465b"
+    }
+  ],
+  "source_manifest_sha256": "d192a76cdeb0256edcf9b55f1f54568385df0f3a796acbb0317856fa21be096a",
+  "status": "NATIVE_ACCEPTED_WITH_DOCUMENTED_LIMITS"
+}

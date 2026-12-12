@@ -1,0 +1,15 @@
+{
+  "implementation_limits": [
+    "Native mission QA used prepared characters and assisted travel or combat. The original Sporali run completed after three original live actors or objects were repositioned. The release includes corrected catalog positions for future runs.",
+    "The representative Tier 8 access and relog checks do not establish individual native coverage of every ingress pad. The switch correction was checked with a focused native return and offline Lua coverage of the unchanged entry predicates."
+  ],
+  "native": {
+    "coverage": "Six group missions completed with 18 attendance credits across three characters. Native access was denied with five wins and verified after all six. Kernagir entry and return, Temple access on relog, and camp persistence were verified.",
+    "focused_fungal_return": "The original Fungal Forest gun switch did not send a zone-observed click and did not move the player. After the type and Lua correction, one ordinary click returned the player to Pellucid Grotto. The separate disc returned natively in the earlier test and retained its definition. The focused test did not repeat missions."
+  },
+  "predecessor_qualifications": {
+    "sha256": "d9e8e7184ce970694d13dfd02f8d5af24992b2e2c56f3b2c87443fb5429acfe0",
+    "tag": "peq-rof2-2026-12-11-sod-void-g"
+  },
+  "release": "Underfoot Tier 6 and Tier 7 group progression"
+}
