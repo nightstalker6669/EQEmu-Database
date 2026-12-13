@@ -1,0 +1,25 @@
+{
+  "base": {
+    "archive_sha256": "cec9c65acd1abd35480962c66d50f70bbbb8698adc84191e7a52589434ca5bc0",
+    "commit": "064cf36276aa05b265b791955df9205cc73a95b1",
+    "full_sql_sha256": "84437ba5faa4286e469022843842441bf8833d07a0f1eed2b35f2d46c809dbba",
+    "release_tag": "peq-rof2-2026-12-13-underfoot-t8"
+  },
+  "existing_volume_upgrade_supported_separately": true,
+  "fresh_install_only": true,
+  "full_sql_sha256": "513ab3a42598372fc7eb70be15f08b68c2fa9bcd4fe0df38e1f60271c29f2da8",
+  "order": [
+    {
+      "bytes": 480,
+      "path": "migrations/underfoot-t9/UNDERFOOT-T9-R66-ATTENDANCE-SCHEMA.sql",
+      "sha256": "075c957dd572fde9eaa0164d638867fed216b205ac21926853b56fb91057cf66"
+    },
+    {
+      "bytes": 121253,
+      "path": "migrations/underfoot-t9/UNDERFOOT-T9-R66-CATALOG.sql",
+      "sha256": "c82cab7e422077d0dd4c098d853b89c774012afc7198457316de0a03b79ca614"
+    }
+  ],
+  "source_manifest_sha256": "307d84685cac15ccb31e9a3d0b421c606550b736fd7cfa5d5c3f79fdd6f4c76a",
+  "status": "NATIVE_ACCEPTED_WITH_DOCUMENTED_LIMITS"
+}

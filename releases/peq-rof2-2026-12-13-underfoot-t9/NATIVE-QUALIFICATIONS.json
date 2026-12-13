@@ -1,0 +1,15 @@
+{
+  "implementation_limits": [
+    "Native testing used assisted navigation and combat including test invulnerability and a QA mallet; it does not qualify unassisted balance.",
+    "Natural clockwork expiry and owner departure cleanup were tested offline; the native run verified their summons and appearance."
+  ],
+  "native": {
+    "coverage": "One ordinary requester earned five prerequisite tasks. Three eligible attendees completed Kill the Hatchlings and received individual attendance. One ordinary attendee verified the Convorteum denial before, entry after, relog and return.",
+    "spore_ingestion": "Fibros dialogue consumed one existing stock globule and the four remaining units were delivered natively; the original component does not support the historical right-click route."
+  },
+  "predecessor_qualifications": {
+    "sha256": "9fb19742f790b739a94fec7b2195ec07dc1f680a7c7a869d9de899ef7663f187",
+    "tag": "peq-rof2-2026-12-13-underfoot-t8"
+  },
+  "release": "Underfoot Tier 9 group progression"
+}
