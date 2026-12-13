@@ -1,0 +1,15 @@
+{
+  "implementation_limits": [
+    "Native mission QA used assisted travel and combat, and scoped corrections for original live encounters. The isolated focused barrier test does not constitute another mission completion.",
+    "Convorteum requires the additional Kill the Hatchlings prerequisite."
+  ],
+  "native": {
+    "coverage": "Four shared missions completed with 12 eligible attendance records across three characters. Volska access and return were verified after the four wins.",
+    "focused_fire_barrier": "A reconstructed isolated post-helper checkpoint used a clone-only door-open fixture. The unchanged native handler received one normal click for closed denial and one for each direction across the open barrier."
+  },
+  "predecessor_qualifications": {
+    "sha256": "673e139420f7f39af3416fdf05d87c611d420b7aadbe4e6489bd5b152bdf4206",
+    "tag": "peq-rof2-2026-12-12-underfoot-t67"
+  },
+  "release": "Underfoot Tier 8 group progression"
+}

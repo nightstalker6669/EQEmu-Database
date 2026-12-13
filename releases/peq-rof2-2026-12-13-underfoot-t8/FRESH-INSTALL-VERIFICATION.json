@@ -1,0 +1,12 @@
+{
+  "full_sql_sha256": "84437ba5faa4286e469022843842441bf8833d07a0f1eed2b35f2d46c809dbba",
+  "predecessor_fresh_install_verification_sha256": "dfa8e9f430bbb6010fe29105dd2f05290519db88d0b683baedbcbd74dc242f9e",
+  "r52_public_zone_access_regression": "All nine public status corrections and the 73 remaining status controls preserved.",
+  "runtime_evidence": "Native gameplay acceptance is qualified in NATIVE-QUALIFICATIONS.json.",
+  "schema_contract": {
+    "bots_version": 0,
+    "custom_version": 0,
+    "schema_version": 9338
+  },
+  "scope": "Exact published r65 full.sql followed by the attendance schema and guarded Underfoot catalog. Canonical fresh installation seed. Import and boot verification are recorded separately."
+}
