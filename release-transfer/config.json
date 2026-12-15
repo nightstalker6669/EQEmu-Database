@@ -1,0 +1,18 @@
+{
+  "mode": "fresh",
+  "tag": "peq-rof2-2026-12-15-underfoot-amulet",
+  "commit": "7a338a241d7406c0b48899e46ad895c73f8cbd4e",
+  "server": "7ad7d428ba3ec374311fa434406adda2152ca996",
+  "assets": [
+    {
+      "name": "PEQ-RoF2-full-2026-12-15-underfoot-amulet.zip",
+      "bytes": 38722021,
+      "sha256": "baf054995ba35469a941d05e7de79c791d23f5660ac2262fedc595081b595546"
+    },
+    {
+      "name": "PEQ-RoF2-full-2026-12-15-underfoot-amulet.zip.sha256",
+      "bytes": 112,
+      "sha256": "187ec81b7815d94768a58debfd55b61616d0c17ee5c793502dde0df8607e853e"
+    }
+  ]
+}
