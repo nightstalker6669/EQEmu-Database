@@ -1,0 +1,25 @@
+{
+  "base": {
+    "archive_sha256": "d61e7b2be7f4aa6b05170624d150e6652fda23ee3da2ab29dc6f4b41150aaabb",
+    "commit": "86d07b3e4fc6792ba7423da0eb70baf75f5653f0",
+    "full_sql_sha256": "9281eb13ec6334747c3387cd69972513d9107e040b0e4c0f6b88063ed3b7e092",
+    "release_tag": "peq-rof2-2026-12-15-underfoot-emblem"
+  },
+  "existing_volume_upgrade_supported_separately": true,
+  "fresh_install_only": true,
+  "full_sql_sha256": "e6dc7b5363b08aca88423424548c4cc8a1df0bc790af90cdb8679199113943c7",
+  "order": [
+    {
+      "bytes": 4946,
+      "path": "migrations/underfoot-amulet/UNDERFOOT-AMULET-R69-RECEIPT-SCHEMA.sql",
+      "sha256": "64931f3129c679b9ea78244c75a1071ea0a9f05559d6ad4e922be30fe680c480"
+    },
+    {
+      "bytes": 395381,
+      "path": "migrations/underfoot-amulet/UNDERFOOT-AMULET-R69-CATALOG.sql",
+      "sha256": "9550635e743c90805deb72eac9d5432c3d6292dd20509f19e0746d7090e66d47"
+    }
+  ],
+  "source_manifest_sha256": "66169a3cc40c3e9a64ee6d654c02c3eb55974b409e1cb1ecbe1625fb68d186cb",
+  "status": "NATIVE_ACCEPTED_WITH_DOCUMENTED_LIMITS"
+}

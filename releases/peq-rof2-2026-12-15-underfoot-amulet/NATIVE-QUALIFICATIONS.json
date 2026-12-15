@@ -1,0 +1,16 @@
+{
+  "implementation_limits": [
+    "Native testing used assisted travel and combat and does not establish unaided balance.",
+    "Auto-combine rejection with loaded ingredients was not established by the focused native test."
+  ],
+  "native": {
+    "coverage": "Three assisted participants completed A Cunning Plan, The Fungal Corruption, Trial of Deconstruction and Trial of Creation, earned individual wins and Amulet flags, and verified Audience admission and return. The Audience encounter is outside this release.",
+    "creation": "Six manual Experiment creations completed during the native raid. A later focused native public-forge test rejected Trial Bracers auto-combine with no ingredients loaded. An isolated compiled-branch test covered all six recipe IDs and neighboring controls.",
+    "fungal": "The native harvest used the targeted dialogue route with the real equipped tool. Icon-click behavior was not established during that raid."
+  },
+  "predecessor_qualifications": {
+    "sha256": "a48772e8008f08b74000282f5328920ea8ad08cc5a16a2f0d56d566845a278b1",
+    "tag": "peq-rof2-2026-12-15-underfoot-emblem"
+  },
+  "release": "Underfoot Amulet of Brell raids"
+}
