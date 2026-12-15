@@ -1,0 +1,25 @@
+{
+  "base": {
+    "archive_sha256": "b0b51dc4938e87772364d6a25118dd6cebdfbff6232830930d279426824945d1",
+    "commit": "ff47d5eb12fcf3f23f0d24e7161a64d0746df0b5",
+    "full_sql_sha256": "5c1dd445ad70a583db15132196c467cf870fcb45754b2129b6dfc0840cccf96d",
+    "release_tag": "peq-rof2-2026-12-14-underfoot-coin"
+  },
+  "existing_volume_upgrade_supported_separately": true,
+  "fresh_install_only": true,
+  "full_sql_sha256": "9281eb13ec6334747c3387cd69972513d9107e040b0e4c0f6b88063ed3b7e092",
+  "order": [
+    {
+      "bytes": 5313,
+      "path": "migrations/underfoot-emblem/UNDERFOOT-EMBLEM-R68-RECEIPT-SCHEMA.sql",
+      "sha256": "a52fcb3b9f4e0f8e0e0234415c91223c03be660e67a31f29dbc28512c74561eb"
+    },
+    {
+      "bytes": 284310,
+      "path": "migrations/underfoot-emblem/UNDERFOOT-EMBLEM-R68-CATALOG.sql",
+      "sha256": "d7e369393253c82c915c63054fdaba1abacb5cabea6c374b1d7f59b6201f342c"
+    }
+  ],
+  "source_manifest_sha256": "cf420a84974b4b69509cfb46ec3c32a7c665163a22e8e929385e0fa316172e8b",
+  "status": "NATIVE_ACCEPTED_WITH_DOCUMENTED_LIMITS"
+}

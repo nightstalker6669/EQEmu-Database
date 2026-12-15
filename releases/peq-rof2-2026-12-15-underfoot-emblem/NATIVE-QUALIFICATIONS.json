@@ -1,0 +1,14 @@
+{
+  "implementation_limits": [
+    "Native testing used assisted navigation and combat; it does not establish unassisted balance."
+  ],
+  "native": {
+    "brath_focused_retest": "A separate isolated native test verified the corrected third-deck summon landing and subsequent movement. The combined chat assertion did not establish the emote; no raid was replayed.",
+    "coverage": "Six assisted players completed Masked Invaders, The Wrath of Brath, Cliknar Hive Guardians, and The Cliknar Queen, earned individual victories and Emblem flags, and qualified for A Cunning Plan admission; the later encounter was not implemented."
+  },
+  "predecessor_qualifications": {
+    "sha256": "5e8185c1a9ae702976e2657887f1e5d5d3e6b4065df50a97f21447e49920d4d7",
+    "tag": "peq-rof2-2026-12-14-underfoot-coin"
+  },
+  "release": "Underfoot Emblem of Brell raids"
+}
