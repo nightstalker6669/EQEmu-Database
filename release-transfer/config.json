@@ -1,0 +1,31 @@
+{
+  "mode": "finish",
+  "tag": "peq-rof2-2026-12-15-underfoot-amulet",
+  "commit": "7a338a241d7406c0b48899e46ad895c73f8cbd4e",
+  "server": "7ad7d428ba3ec374311fa434406adda2152ca996",
+  "assets": [
+    {
+      "name": "PEQ-RoF2-upgrade-r69-to-r70.zip",
+      "bytes": 33395,
+      "sha256": "ece355506987af67e4005fc900f6ba83f1c3df6b74d7ec18262482fc869b26c2"
+    },
+    {
+      "name": "PEQ-RoF2-upgrade-r69-to-r70.zip.sha256",
+      "bytes": 98,
+      "sha256": "d0129cf1533ad39908c767426dd4e20ce4046b12fcd0781e6c6ae1fc932cd8e8"
+    }
+  ],
+  "id": 483850346,
+  "fresh_assets": {
+    "PEQ-RoF2-full-2026-12-15-underfoot-amulet.zip": {
+      "id": 887037513,
+      "digest": "sha256:baf054995ba35469a941d05e7de79c791d23f5660ac2262fedc595081b595546"
+    },
+    "PEQ-RoF2-full-2026-12-15-underfoot-amulet.zip.sha256": {
+      "id": 887037517,
+      "digest": "sha256:187ec81b7815d94768a58debfd55b61616d0c17ee5c793502dde0df8607e853e"
+    }
+  },
+  "server_tag": "rof2-ci-r70-a1-7ad7d428ba3e",
+  "server_pin_sha256": "853d8f568754025e9e1a5c5727cdf532f743be037b8e489ce3c800247f565b00"
+}
