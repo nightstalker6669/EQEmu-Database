@@ -1,0 +1,25 @@
+{
+  "base": {
+    "archive_sha256": "f4cb4047d51319bb4a1b7cb538b4d878308569f9dfc57dc04147a4ee9762e3c0",
+    "commit": "a9a6ad2ced363d89d4b8ba42422a0ed1c47637bf",
+    "full_sql_sha256": "513ab3a42598372fc7eb70be15f08b68c2fa9bcd4fe0df38e1f60271c29f2da8",
+    "release_tag": "peq-rof2-2026-12-13-underfoot-t9"
+  },
+  "existing_volume_upgrade_supported_separately": true,
+  "fresh_install_only": true,
+  "full_sql_sha256": "5c1dd445ad70a583db15132196c467cf870fcb45754b2129b6dfc0840cccf96d",
+  "order": [
+    {
+      "bytes": 3984,
+      "path": "migrations/underfoot-coin/UNDERFOOT-COIN-R67-RECEIPT-SCHEMA.sql",
+      "sha256": "75d464670c062618551a4977431125a3ba4280c32f576b58de9a9e99965cab25"
+    },
+    {
+      "bytes": 241535,
+      "path": "migrations/underfoot-coin/UNDERFOOT-COIN-R67-CATALOG.sql",
+      "sha256": "0fd6053978439219024dc7709c69ac560847fd9a3615e922b4fbe69cfb96d896"
+    }
+  ],
+  "source_manifest_sha256": "376657777b0449cacda20c1e54b6fac556781eb071eb440db1b31656bd53d268",
+  "status": "NATIVE_ACCEPTED_WITH_DOCUMENTED_LIMITS"
+}

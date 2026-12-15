@@ -1,0 +1,15 @@
+{
+  "implementation_limits": [
+    "Native testing used assisted navigation and combat; it does not establish unassisted balance.",
+    "The permanent Unburrowing callback continuity was tested in an offline Lua harness; the native original run used temporary recovery."
+  ],
+  "native": {
+    "coverage": "Six assisted players completed Fippy\u2019s Revenge, The Unburrowing, and The Beast Below, opened each cache and earned six Coin flags. The next gate was checked; its encounter was not completed.",
+    "recovery": "The original Unburrowing occurrence required a temporary checkpoint recovery after a callback defect. The corrected permanent callback and recovery removal were verified separately."
+  },
+  "predecessor_qualifications": {
+    "sha256": "d9be9fa0ed7358306824d863576c6dd5b5e0890e9126a2daa60e3f191bf59a59",
+    "tag": "peq-rof2-2026-12-13-underfoot-t9"
+  },
+  "release": "Underfoot Coin of Brell raids"
+}
