@@ -1,0 +1,31 @@
+{
+  "mode": "finish",
+  "tag": "peq-rof2-2026-12-20-underfoot-convorteum",
+  "commit": "78db7cd09ce12592ec919b1a15740cb4d3583d03",
+  "server": "c0f8540758fa0893586654d3ff1cd539966e88a0",
+  "assets": [
+    {
+      "name": "PEQ-RoF2-upgrade-r71-to-r72.zip",
+      "bytes": 20132,
+      "sha256": "a08fca4c8b86cf064cde1991d35e4bb6aba4252a7a1afb9e4bb562522692eed3"
+    },
+    {
+      "name": "PEQ-RoF2-upgrade-r71-to-r72.zip.sha256",
+      "bytes": 98,
+      "sha256": "a806211cb19e2273569f73036d46d0da3c5596645e329677b18ed698e2f55da8"
+    }
+  ],
+  "id": 490198088,
+  "fresh_assets": {
+    "PEQ-RoF2-full-2026-12-20-underfoot-convorteum.zip": {
+      "id": 911542061,
+      "digest": "sha256:be8a90feaf088e9e446f077efe9b5f786c8a5a4c64fd473b87693bc22687459f"
+    },
+    "PEQ-RoF2-full-2026-12-20-underfoot-convorteum.zip.sha256": {
+      "id": 911542066,
+      "digest": "sha256:7b033b271d27b0fc72e675a1b45e624c276b021c3518efa12c4fc86f5627c408"
+    }
+  },
+  "server_tag": "rof2-ci-r72-a1-c0f8540758fa",
+  "server_pin_sha256": "24a9822f704d28031295635cac0af5fcf558da9a351bcf777ccf673797b9c2df"
+}
