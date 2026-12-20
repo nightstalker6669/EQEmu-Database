@@ -1,0 +1,18 @@
+{
+  "mode": "fresh",
+  "tag": "peq-rof2-2026-12-20-underfoot-audience",
+  "commit": "c24a15f738c98917f053be9233311a1abac13c91",
+  "server": "281f135a25d9fe04c1585be9557b61cf1a4295f2",
+  "assets": [
+    {
+      "name": "PEQ-RoF2-full-2026-12-20-underfoot-audience.zip",
+      "bytes": 38730310,
+      "sha256": "692c3723e6b14bf4addaaa02b2f582ad737c607d7570afaa2c346a353b425772"
+    },
+    {
+      "name": "PEQ-RoF2-full-2026-12-20-underfoot-audience.zip.sha256",
+      "bytes": 114,
+      "sha256": "282b88bac09ee7562c2124c8854092407716798aa41911778e4a27ab3a7070f6"
+    }
+  ]
+}
