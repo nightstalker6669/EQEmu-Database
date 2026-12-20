@@ -1,0 +1,31 @@
+{
+  "mode": "finish",
+  "tag": "peq-rof2-2026-12-20-hot-tier1",
+  "commit": "1a9017730b5bab03608d4892aca0c57236149ba8",
+  "server": "d09c2289de1840d98bd3f4e822c56fc9e23fac5a",
+  "assets": [
+    {
+      "name": "PEQ-RoF2-upgrade-r72-to-r73.zip",
+      "bytes": 22571,
+      "sha256": "524d0e804a33fafc30b574f8796436b319474842f88e4104dfefa67af011887e"
+    },
+    {
+      "name": "PEQ-RoF2-upgrade-r72-to-r73.zip.sha256",
+      "bytes": 98,
+      "sha256": "1920c8f9341721618f66b954f6d80ec0bdef2bba8df1f2d7448fa6b4453f011a"
+    }
+  ],
+  "id": 490323976,
+  "fresh_assets": {
+    "PEQ-RoF2-full-2026-12-20-hot-tier1.zip": {
+      "id": 912159075,
+      "digest": "sha256:3f2c02cd2b7e033fdea5905965af9132fed5ab291f31971ab90de2aab5a502a9"
+    },
+    "PEQ-RoF2-full-2026-12-20-hot-tier1.zip.sha256": {
+      "id": 912159074,
+      "digest": "sha256:a991497727463cf38ee157b9e69adf4e62829859341cace24f8c0668d306e11f"
+    }
+  },
+  "server_tag": "rof2-ci-r73-a1-d09c2289de18",
+  "server_pin_sha256": "f38a89cbaf0e22d0f0d15752069a65f200f40ee8a5e4216853ba9524254d013f"
+}

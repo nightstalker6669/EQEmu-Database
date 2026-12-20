@@ -1,0 +1,20 @@
+name: Transfer House of Thule Tier 1 finish release assets
+on:
+  push:
+    branches: [release-upload-hot-tier1-finish]
+permissions:
+  contents: write
+concurrency: peq-public-release
+jobs:
+  publish:
+    if: github.repository == 'nightstalker6669/EQEmu-Database' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Verify and publish exact assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash release-transfer/publish.sh
