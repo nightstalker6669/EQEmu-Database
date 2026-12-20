@@ -1,0 +1,25 @@
+{
+  "base": {
+    "archive_sha256": "baf054995ba35469a941d05e7de79c791d23f5660ac2262fedc595081b595546",
+    "commit": "7a338a241d7406c0b48899e46ad895c73f8cbd4e",
+    "full_sql_sha256": "e6dc7b5363b08aca88423424548c4cc8a1df0bc790af90cdb8679199113943c7",
+    "release_tag": "peq-rof2-2026-12-15-underfoot-amulet"
+  },
+  "existing_volume_upgrade_supported_separately": true,
+  "fresh_install_only": true,
+  "full_sql_sha256": "26da43fc631b61f0929b3a6dce161942d8ccab5a5b4b2056e7dc0fa2194fa0ee",
+  "order": [
+    {
+      "bytes": 3315,
+      "path": "migrations/underfoot-audience/UNDERFOOT-AUDIENCE-R70-RECEIPT-SCHEMA.sql",
+      "sha256": "30623834845929f9a3c39b116f6d1b0959ca54b06187be973e92d67e021006a5"
+    },
+    {
+      "bytes": 30127,
+      "path": "migrations/underfoot-audience/UNDERFOOT-AUDIENCE-R70-CATALOG.sql",
+      "sha256": "7f6c648b56c41af1187beac8ab9ce01d342c134a9fa082e4e05750fa020bc4c1"
+    }
+  ],
+  "source_manifest_sha256": "aeed251f1a72d40908cac7828af2247b6e3b4be1096f2eea1fd7ac3352ff703b",
+  "status": "NATIVE_ACCEPTED_WITH_DOCUMENTED_LIMITS"
+}

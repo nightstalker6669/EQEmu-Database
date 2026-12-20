@@ -1,0 +1,12 @@
+{
+  "full_sql_sha256": "26da43fc631b61f0929b3a6dce161942d8ccab5a5b4b2056e7dc0fa2194fa0ee",
+  "predecessor_fresh_install_verification_sha256": "cb829d12038c503d1c6d96c07fbea12555ff5362d64b7b8c1f73327ae2abeb38",
+  "r52_public_zone_access_regression": "All nine public status corrections and the 73 remaining status controls preserved.",
+  "runtime_evidence": "Native gameplay acceptance is qualified in NATIVE-QUALIFICATIONS.json.",
+  "schema_contract": {
+    "bots_version": 0,
+    "custom_version": 0,
+    "schema_version": 9338
+  },
+  "scope": "Exact published r70 full.sql followed by the receipt schema and guarded Audience catalog. Canonical fresh installation seed. Import and boot verification are recorded separately."
+}

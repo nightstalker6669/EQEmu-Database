@@ -1,0 +1,14 @@
+{
+  "implementation_limits": [
+    "Native evidence covers the encounter and vestibule admission, relog and return; it does not establish Convorteum fights or outsider denial."
+  ],
+  "native": {
+    "coverage": "Three ordinary characters defeated the original Audience encounter and earned individual victory records. They entered the private Convorteum vestibule, relogged and returned. No Convorteum encounter was tested.",
+    "limits": "The assigned outsider denial was not exercised natively. Public staging support was used; the encounter used ordinary player combat."
+  },
+  "predecessor_qualifications": {
+    "sha256": "10fb99584a7e9a2207e5f1fd8dca3c62c45c577fda836bcf8046b6112bf3ca0d",
+    "tag": "peq-rof2-2026-12-15-underfoot-amulet"
+  },
+  "release": "Original Audience of Brell and Convorteum vestibule"
+}
