@@ -1,0 +1,31 @@
+{
+  "mode": "finish",
+  "tag": "peq-rof2-2026-12-20-underfoot-audience",
+  "commit": "c24a15f738c98917f053be9233311a1abac13c91",
+  "server": "281f135a25d9fe04c1585be9557b61cf1a4295f2",
+  "assets": [
+    {
+      "name": "PEQ-RoF2-upgrade-r70-to-r71.zip",
+      "bytes": 20697,
+      "sha256": "84503143793cfb7676a5dcf8c30392f188bd48c5252baa9b64de6b5416f9d50b"
+    },
+    {
+      "name": "PEQ-RoF2-upgrade-r70-to-r71.zip.sha256",
+      "bytes": 98,
+      "sha256": "805eaf49caf24b23d350c10901ed4db4d5a8852698b9c83798c1aaaf6a73fb08"
+    }
+  ],
+  "id": 490088605,
+  "fresh_assets": {
+    "PEQ-RoF2-full-2026-12-20-underfoot-audience.zip": {
+      "id": 910999709,
+      "digest": "sha256:692c3723e6b14bf4addaaa02b2f582ad737c607d7570afaa2c346a353b425772"
+    },
+    "PEQ-RoF2-full-2026-12-20-underfoot-audience.zip.sha256": {
+      "id": 910999706,
+      "digest": "sha256:282b88bac09ee7562c2124c8854092407716798aa41911778e4a27ab3a7070f6"
+    }
+  },
+  "server_tag": "rof2-ci-r71-a1-281f135a25d9",
+  "server_pin_sha256": "f88a4e16fe10515930b1b3d63b6343cc4db5e2d96416e6794c5a7e849c52269d"
+}
