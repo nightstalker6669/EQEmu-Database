@@ -1,0 +1,18 @@
+{
+  "mode": "fresh",
+  "tag": "peq-rof2-2026-12-20-underfoot-convorteum",
+  "commit": "78db7cd09ce12592ec919b1a15740cb4d3583d03",
+  "server": "c0f8540758fa0893586654d3ff1cd539966e88a0",
+  "assets": [
+    {
+      "name": "PEQ-RoF2-full-2026-12-20-underfoot-convorteum.zip",
+      "bytes": 38738931,
+      "sha256": "be8a90feaf088e9e446f077efe9b5f786c8a5a4c64fd473b87693bc22687459f"
+    },
+    {
+      "name": "PEQ-RoF2-full-2026-12-20-underfoot-convorteum.zip.sha256",
+      "bytes": 116,
+      "sha256": "7b033b271d27b0fc72e675a1b45e624c276b021c3518efa12c4fc86f5627c408"
+    }
+  ]
+}
