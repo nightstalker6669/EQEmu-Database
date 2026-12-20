@@ -1,0 +1,25 @@
+{
+  "base": {
+    "archive_sha256": "be8a90feaf088e9e446f077efe9b5f786c8a5a4c64fd473b87693bc22687459f",
+    "commit": "78db7cd09ce12592ec919b1a15740cb4d3583d03",
+    "full_sql_sha256": "28a28510ab287386fd2ad9764487d6993ed4642463280531b74f2e1be617c702",
+    "release_tag": "peq-rof2-2026-12-20-underfoot-convorteum"
+  },
+  "existing_volume_upgrade_supported_separately": true,
+  "fresh_install_only": true,
+  "full_sql_sha256": "1ce5694003b06ba37fc100fbed2dce28015e207450a21cf8cca4e33abe32f90a",
+  "order": [
+    {
+      "bytes": 3912,
+      "path": "migrations/hot-tier1/HOT-TIER1-R72-RECEIPT-SCHEMA.sql",
+      "sha256": "26b19938aa1048aef4a36b28def29a7615e70330d819b665437fc149faf16c58"
+    },
+    {
+      "bytes": 63033,
+      "path": "migrations/hot-tier1/HOT-TIER1-R72-CATALOG.sql",
+      "sha256": "d074dd04e443f3a1d5738226b53e077a028ce1d87d74a3f1464f6191a9e5d200"
+    }
+  ],
+  "source_manifest_sha256": "39c8b990040e5dd04b31c5f01459d0e0b3835e4b60ad6e4e04530df5cb49d243",
+  "status": "NATIVE_ACCEPTED_WITH_DOCUMENTED_LIMITS"
+}

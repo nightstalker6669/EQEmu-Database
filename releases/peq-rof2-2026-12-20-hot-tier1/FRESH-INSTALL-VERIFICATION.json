@@ -1,0 +1,12 @@
+{
+  "full_sql_sha256": "1ce5694003b06ba37fc100fbed2dce28015e207450a21cf8cca4e33abe32f90a",
+  "predecessor_fresh_install_verification_sha256": "604562b22424a665199f79288fd9c42f05b2809c8a8120eb1cdcd270a4ff0953",
+  "r52_public_zone_access_regression": "All nine public status corrections and the 73 remaining status controls preserved.",
+  "runtime_evidence": "Native gameplay acceptance is qualified in NATIVE-QUALIFICATIONS.json.",
+  "schema_contract": {
+    "bots_version": 0,
+    "custom_version": 0,
+    "schema_version": 9338
+  },
+  "scope": "Exact published r72 full.sql followed by the receipt schema and guarded House of Thule Tier 1 catalog. Canonical fresh installation seed. Import and boot verification are recorded separately."
+}
