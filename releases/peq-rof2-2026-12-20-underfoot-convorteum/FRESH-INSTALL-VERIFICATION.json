@@ -1,0 +1,12 @@
+{
+  "full_sql_sha256": "28a28510ab287386fd2ad9764487d6993ed4642463280531b74f2e1be617c702",
+  "predecessor_fresh_install_verification_sha256": "23002fd80aad8d0bc7f49c059096404b94da0a2cb63b25c2812fc409f1a8cb13",
+  "r52_public_zone_access_regression": "All nine public status corrections and the 73 remaining status controls preserved.",
+  "runtime_evidence": "Native gameplay acceptance is qualified in NATIVE-QUALIFICATIONS.json.",
+  "schema_contract": {
+    "bots_version": 0,
+    "custom_version": 0,
+    "schema_version": 9338
+  },
+  "scope": "Exact published r71 full.sql followed by the receipt schema and guarded Convorteum catalog. Canonical fresh installation seed. Import and boot verification are recorded separately."
+}

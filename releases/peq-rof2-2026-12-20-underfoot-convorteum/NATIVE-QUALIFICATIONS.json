@@ -1,0 +1,14 @@
+{
+  "implementation_limits": [
+    "Native testing does not establish the two partially observed or one stale actor appearances."
+  ],
+  "native": {
+    "appearance": "Thirteen of sixteen reviewed actor appearances were confirmed; two were partial and one capture was stale.",
+    "coverage": "Three ordinary players completed seven ordered original challenges in one expedition and earned 21 individual wins. A same-instance relog and return were observed. Incidental public travel assistance was used."
+  },
+  "predecessor_qualifications": {
+    "sha256": "82d059b34649406ab0007459fbf59f49280e3b82b389f69cc1b701162e231e22",
+    "tag": "peq-rof2-2026-12-20-underfoot-audience"
+  },
+  "release": "Seven original Convorteum challenges"
+}

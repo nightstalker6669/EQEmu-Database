@@ -1,0 +1,25 @@
+{
+  "base": {
+    "archive_sha256": "692c3723e6b14bf4addaaa02b2f582ad737c607d7570afaa2c346a353b425772",
+    "commit": "c24a15f738c98917f053be9233311a1abac13c91",
+    "full_sql_sha256": "26da43fc631b61f0929b3a6dce161942d8ccab5a5b4b2056e7dc0fa2194fa0ee",
+    "release_tag": "peq-rof2-2026-12-20-underfoot-audience"
+  },
+  "existing_volume_upgrade_supported_separately": true,
+  "fresh_install_only": true,
+  "full_sql_sha256": "28a28510ab287386fd2ad9764487d6993ed4642463280531b74f2e1be617c702",
+  "order": [
+    {
+      "bytes": 3899,
+      "path": "migrations/underfoot-convorteum/UNDERFOOT-CONVORTEUM-R71-RECEIPT-SCHEMA.sql",
+      "sha256": "2ba4c057d768df0b0c1069224daf9cacf6187a24b81db6b7025aa09cbb00a307"
+    },
+    {
+      "bytes": 59094,
+      "path": "migrations/underfoot-convorteum/UNDERFOOT-CONVORTEUM-R71-CATALOG.sql",
+      "sha256": "0d7403b794df05cb7cb4430383c22dba63e4894b6698d696e4b6dfe9b1378898"
+    }
+  ],
+  "source_manifest_sha256": "16c2a6b00dc814899f0d09215da8878d27091cc61f75d771dbdaf438437c7de0",
+  "status": "NATIVE_ACCEPTED_WITH_DOCUMENTED_LIMITS"
+}
