@@ -1,0 +1,18 @@
+{
+  "mode": "fresh",
+  "tag": "peq-rof2-2026-12-20-hot-tier2-through-tier4",
+  "commit": "43528f04124fba5e390563e0f3b7fc0fd5642655",
+  "server": "4826ea8ed2855864ba7e66d1bb46fe39d98c68c3",
+  "assets": [
+    {
+      "name": "PEQ-RoF2-full-2026-12-20-hot-tier2-through-tier4.zip",
+      "bytes": 38802450,
+      "sha256": "fb44318ed22c5d4954dc5e3ad30062a3391908fd6e361d03f9606ce551c1f801"
+    },
+    {
+      "name": "PEQ-RoF2-full-2026-12-20-hot-tier2-through-tier4.zip.sha256",
+      "bytes": 119,
+      "sha256": "bd6747b377ed3bcabe804e6eda11aa628014ecc75f7a6f647aaad67a6824c9dd"
+    }
+  ]
+}
