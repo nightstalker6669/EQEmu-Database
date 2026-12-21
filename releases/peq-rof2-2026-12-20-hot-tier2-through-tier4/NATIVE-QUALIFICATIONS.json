@@ -1,0 +1,14 @@
+{
+  "implementation_limits": [
+    "Original encounters use stock assets; QA mallet acceleration was used in the late-raid run."
+  ],
+  "native": {
+    "appearance": "Appearance evidence is qualified in the reviewed native footage.",
+    "coverage": "Three ordinary players completed four original Tier 2 raids and twelve original Tier 3 and Tier 4 encounters. Ordinary key use and Sanctum same-instance relog were observed. QA mallet acceleration and public travel assistance were used."
+  },
+  "predecessor_qualifications": {
+    "sha256": "2f6571049f180509b8af94b263cb5f4e6c1efdbb1827bce219cf99cb1bbdf529",
+    "tag": "peq-rof2-2026-12-20-hot-tier1"
+  },
+  "release": "House of Thule Tier 2 through Tier 4 raids"
+}

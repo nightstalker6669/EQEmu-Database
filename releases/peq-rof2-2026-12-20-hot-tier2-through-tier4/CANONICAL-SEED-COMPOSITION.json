@@ -1,0 +1,40 @@
+{
+  "base": {
+    "archive_sha256": "3f2c02cd2b7e033fdea5905965af9132fed5ab291f31971ab90de2aab5a502a9",
+    "commit": "1a9017730b5bab03608d4892aca0c57236149ba8",
+    "full_sql_sha256": "1ce5694003b06ba37fc100fbed2dce28015e207450a21cf8cca4e33abe32f90a",
+    "release_tag": "peq-rof2-2026-12-20-hot-tier1"
+  },
+  "existing_volume_upgrade_supported_separately": true,
+  "fresh_install_only": true,
+  "full_sql_sha256": "4ec968e9bbd18d32fc759a7eb478f7d94f4b401ee507b5f1a5c420379d3e8bf9",
+  "order": [
+    {
+      "bytes": 4791,
+      "path": "migrations/hot-tier2-through-tier4/HOT-TIER2-R73-RECEIPT-SCHEMA.sql",
+      "sha256": "ea0744de9274f12fce78d0667573200aafe7a3a7e4abb41ed59879bdf3222301"
+    },
+    {
+      "bytes": 129120,
+      "path": "migrations/hot-tier2-through-tier4/HOT-TIER2-R73-CATALOG.sql",
+      "sha256": "793a989a443321ea9798a06b11e4065fc775cbcce01c4fcea3290fe8e39e4c60"
+    },
+    {
+      "bytes": 7211,
+      "path": "migrations/hot-tier2-through-tier4/HOT-LATE-R73-RECEIPT-SCHEMA.sql",
+      "sha256": "93d8d977e8685db6a19f70a664e22567f238973fe00d9e4708488005713cc3b2"
+    },
+    {
+      "bytes": 297865,
+      "path": "migrations/hot-tier2-through-tier4/HOT-LATE-R73-CATALOG.sql",
+      "sha256": "c30d51caabdce52de2fd4522ec7dee014a6a68f159fcab33ba8f13c27fe98a5e"
+    },
+    {
+      "bytes": 33382,
+      "path": "migrations/hot-tier2-through-tier4/HOT-LATE-R73-ACHIEVEMENTS.sql",
+      "sha256": "52461de7682a58ab3adcf2e103d193754b03fc1fa41c9668efc89f68d0c8d5cd"
+    }
+  ],
+  "source_manifest_sha256": "a1da5725934ba4a052f0f360ad609aa4a400a1e206dfb68094e10c1f3dbcabd6",
+  "status": "NATIVE_ACCEPTED_WITH_DOCUMENTED_LIMITS"
+}

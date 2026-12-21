@@ -1,0 +1,12 @@
+{
+  "full_sql_sha256": "4ec968e9bbd18d32fc759a7eb478f7d94f4b401ee507b5f1a5c420379d3e8bf9",
+  "predecessor_fresh_install_verification_sha256": "c20a3651aafc8a548faf401d27b36329095c78553f74c2cb813e426c9294fb10",
+  "r52_public_zone_access_regression": "All nine public status corrections and the 73 remaining status controls preserved.",
+  "runtime_evidence": "Native gameplay acceptance is qualified in NATIVE-QUALIFICATIONS.json.",
+  "schema_contract": {
+    "bots_version": 0,
+    "custom_version": 0,
+    "schema_version": 9338
+  },
+  "scope": "Exact published r73 full.sql followed by the five accepted Tier 2 and late HoT schema, catalog and achievement members. Canonical fresh installation seed. Import and boot verification are recorded separately."
+}
