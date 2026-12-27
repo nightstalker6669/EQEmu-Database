@@ -1,0 +1,18 @@
+{
+  "mode": "fresh",
+  "tag": "peq-rof2-2026-12-26-voa-argath",
+  "commit": "66daebeac7d86f99d1bc1465cf58f62c509cc513",
+  "server": "38d1b053c099d9b0e37f3d6f5a5438ae1d2652ec",
+  "assets": [
+    {
+      "name": "PEQ-RoF2-full-2026-12-26-voa-argath.zip",
+      "bytes": 38816536,
+      "sha256": "b27abae1350d59a8bee500a78ac6188b7b0e6e45ae8152c885d064c2bc00ba07"
+    },
+    {
+      "name": "PEQ-RoF2-full-2026-12-26-voa-argath.zip.sha256",
+      "bytes": 106,
+      "sha256": "6adfa672bb44f22b184c4f369236b67ff710ae1cbe7f3266fc88af6310c2c060"
+    }
+  ]
+}
