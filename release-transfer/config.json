@@ -1,0 +1,31 @@
+{
+  "mode": "finish",
+  "tag": "peq-rof2-2026-12-26-voa-argath",
+  "commit": "66daebeac7d86f99d1bc1465cf58f62c509cc513",
+  "server": "38d1b053c099d9b0e37f3d6f5a5438ae1d2652ec",
+  "assets": [
+    {
+      "name": "PEQ-RoF2-upgrade-r74-to-r75.zip",
+      "bytes": 24515,
+      "sha256": "57a4e98b5c77e71431732d1246d99a56c8919238a50e3203a94dfc5ab0a852ea"
+    },
+    {
+      "name": "PEQ-RoF2-upgrade-r74-to-r75.zip.sha256",
+      "bytes": 98,
+      "sha256": "bfe4b3aadc83f79bc86768158e910d3be0084bf6a8b34b37f6ec8d8a5a41aba5"
+    }
+  ],
+  "id": 499099772,
+  "fresh_assets": {
+    "PEQ-RoF2-full-2026-12-26-voa-argath.zip": {
+      "id": 949886867,
+      "digest": "sha256:b27abae1350d59a8bee500a78ac6188b7b0e6e45ae8152c885d064c2bc00ba07"
+    },
+    "PEQ-RoF2-full-2026-12-26-voa-argath.zip.sha256": {
+      "id": 949886869,
+      "digest": "sha256:6adfa672bb44f22b184c4f369236b67ff710ae1cbe7f3266fc88af6310c2c060"
+    }
+  },
+  "server_tag": "rof2-ci-r75-a1-38d1b053c099",
+  "server_pin_sha256": "beff1a2844151e80007d64f751af26141b946bd8df6be944afa5585820ab738e"
+}
