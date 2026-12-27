@@ -1,0 +1,12 @@
+{
+  "full_sql_sha256": "d598aefdca55544e00dfba87ed06d9e9cd2f13c233abf4384faaa29a9b697830",
+  "predecessor_fresh_install_verification_sha256": "207e115d62bab9e53c968e993681fd8ac28b657cbd91eaee99cf6fa34ffeef93",
+  "r52_public_zone_access_regression": "All nine public status corrections and the 73 remaining status controls preserved.",
+  "runtime_evidence": "Native gameplay acceptance is qualified in NATIVE-QUALIFICATIONS.json.",
+  "schema_contract": {
+    "bots_version": 0,
+    "custom_version": 0,
+    "schema_version": 9338
+  },
+  "scope": "Exact published r74 full.sql followed by the two accepted Argath schema and catalog members. Canonical fresh installation seed. Import and boot verification are recorded separately."
+}

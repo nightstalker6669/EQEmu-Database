@@ -1,0 +1,14 @@
+{
+  "implementation_limits": [
+    "Original encounters use stock assets."
+  ],
+  "native": {
+    "appearance": "Appearance evidence is qualified in reviewed footage.",
+    "coverage": "Three ordinary players completed six tasks, two group missions and the original raid; Alaran and the separate Record click were verified. QA mallet and public travel assistance were used."
+  },
+  "predecessor_qualifications": {
+    "sha256": "ae562c03fd96720b11deb2f58b25f37cd4b128f035978cce1cb1d24697fc9235",
+    "tag": "peq-rof2-2026-12-20-hot-tier2-through-tier4"
+  },
+  "release": "Veil of Alaris Argath"
+}

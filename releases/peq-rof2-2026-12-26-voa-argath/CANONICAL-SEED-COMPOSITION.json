@@ -1,0 +1,25 @@
+{
+  "base": {
+    "archive_sha256": "fb44318ed22c5d4954dc5e3ad30062a3391908fd6e361d03f9606ce551c1f801",
+    "commit": "43528f04124fba5e390563e0f3b7fc0fd5642655",
+    "full_sql_sha256": "4ec968e9bbd18d32fc759a7eb478f7d94f4b401ee507b5f1a5c420379d3e8bf9",
+    "release_tag": "peq-rof2-2026-12-20-hot-tier2-through-tier4"
+  },
+  "existing_volume_upgrade_supported_separately": true,
+  "fresh_install_only": true,
+  "full_sql_sha256": "d598aefdca55544e00dfba87ed06d9e9cd2f13c233abf4384faaa29a9b697830",
+  "order": [
+    {
+      "bytes": 3352,
+      "path": "migrations/voa-argath/ARGATH-RECEIPT-SCHEMA.sql",
+      "sha256": "bc48ea9f14177c9c80acf39c20c4fa8d1847c68eade66d6278fe170a80cc53d8"
+    },
+    {
+      "bytes": 67790,
+      "path": "migrations/voa-argath/ARGATH-CATALOG.sql",
+      "sha256": "30c5068119ddcb09c648bc2d66d582ae3b127b5b32e7a226aa5b2d9da19ff71a"
+    }
+  ],
+  "source_manifest_sha256": "aa441013884e86c48c8c4d98594bf86ca4942f55b6a1f9bd2866ed2d45c18f65",
+  "status": "NATIVE_ACCEPTED_WITH_DOCUMENTED_LIMITS"
+}
